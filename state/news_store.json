@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-29T20:45:03Z",
+  "generated_at": "2026-11-30T08:24:41Z",
   "items": [
     {
       "id": "eb426e0bad7704c1c8247381",
@@ -13612,83 +13612,6 @@
         "confidence": "medium"
       },
       "event_id": "evt_ad92db1dcc09"
-    },
-    {
-      "id": "37929ea7a4e31fd67149ae2d",
-      "title": "Climate infrastructure provider, CDR financier ink one of India’s largest biochar offtake deals - Carbon Pulse",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBPbXdyNF8tRzFPYmZGel9oSk00bjMyWkpkbnhDT1FrTm9zVDJabVRwSDdOVWkyLXFPTGc0WmlIWXlLNVNwRXo0?oc=5",
-      "source": "Carbon Pulse",
-      "published": "2026-06-03T07:00:00Z",
-      "summary": "Climate infrastructure provider, CDR financier ink one of India’s largest biochar offtake deals Carbon Pulse",
-      "collected_at": "2026-10-03T05:18:02Z",
-      "_collector_source_id": "carbon_pulse_projects",
-      "_collector_source_name": "Carbon Pulse — projects and methodologies",
-      "_priority": 1.1,
-      "_official": false,
-      "relevance_score": 6.6,
-      "relevance_reasons": [
-        "biochar",
-        "india"
-      ],
-      "category": "Finance & investment",
-      "tags": [
-        "biochar",
-        "offtake"
-      ],
-      "entities": {
-        "projects": [],
-        "developers": [],
-        "methodologies": [],
-        "registries": []
-      },
-      "geo": {
-        "level": "national",
-        "district": null,
-        "state": null,
-        "lat": null,
-        "lon": null,
-        "method": "india_only",
-        "confidence": "medium"
-      },
-      "event_id": "evt_bf8c7f2c79b2"
-    },
-    {
-      "id": "0426d1f056ff24afcd831833",
-      "title": "Jain Irrigation Launches 20,000-Tonne Biochar Facility in India - Global Agriculture",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZW5XU2d2REJJQVJjbUp2STdfbThpeXNHWG1sUEh1LTlqVWlENGtSM0xOTmM1TEx0MDZOWVRUZUZ5aTBVNk5hbXV5QmxMclJnMk1KMUV2T2piY1lpWHllc3Q3dEdvdzBzZjRhWUtyUlJnMzRWMFkxVnRPYkN6b2lhNWtfc3Ezcnp4SnRjdkRDMW1ZUjdpbnRqaUlpQnh2VWhtNnk2M0dTd1Y4SXhNeGFaaGN4bEhiTldab2pB?oc=5",
-      "source": "Global Agriculture",
-      "published": "2026-06-03T07:00:00Z",
-      "summary": "Jain Irrigation Launches 20,000-Tonne Biochar Facility in India Global Agriculture",
-      "collected_at": "2026-11-29T20:30:13Z",
-      "_collector_source_id": "india_biochar_removals",
-      "_collector_source_name": "India biochar and removals",
-      "_priority": 0.95,
-      "_official": false,
-      "relevance_score": 5.7,
-      "relevance_reasons": [
-        "biochar",
-        "india"
-      ],
-      "category": "Carbon removals",
-      "tags": [
-        "biochar"
-      ],
-      "entities": {
-        "projects": [],
-        "developers": [],
-        "methodologies": [],
-        "registries": []
-      },
-      "geo": {
-        "level": "national",
-        "district": null,
-        "state": null,
-        "lat": null,
-        "lon": null,
-        "method": "india_only",
-        "confidence": "medium"
-      },
-      "event_id": "evt_d1c636daef71"
     }
   ]
 }
