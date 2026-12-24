@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T06:48:14Z",
+  "generated_at": "2026-12-24T05:11:47Z",
   "projects": [
     {
       "id": "GS343",
@@ -1844,7 +1844,7 @@
       "name": "Orb Energy Solar Program in India - VPA03",
       "registry": "GOLD",
       "developer": "Orb Energy Private Limited",
-      "methodology": "AMS-II.C. Demand-side energy efficiency activities for specific technologies",
+      "methodology": null,
       "state": null,
       "district": null,
       "lat": null,
@@ -2360,7 +2360,7 @@
       "id": "GS6857",
       "name": "15 MW Wind energy farm at Gopalpura Karnataka by HZL",
       "registry": "GOLD",
-      "developer": "Hindustan Zinc Limited",
+      "developer": "Hindustan Zinc Limited (Suspended: Account Fee)",
       "methodology": "AMS-I.D. Grid connected renewable electricity generation",
       "state": "Karnataka",
       "district": null,
@@ -2371,7 +2371,7 @@
       "id": "GS6858",
       "name": "21 MW Wind energy farm at Palladam TamilNadu by HZL",
       "registry": "GOLD",
-      "developer": "Hindustan Zinc Limited",
+      "developer": "Hindustan Zinc Limited (Suspended: Account Fee)",
       "methodology": "ACM0002 Grid-connected electricity generation from renewable sources",
       "state": "Tamil Nadu",
       "district": null,
@@ -2647,7 +2647,7 @@
       "name": "100 MW Solar Power plant in Maharashtra",
       "registry": "GOLD",
       "developer": "Juniper Green Energy Pvt. Ltd.",
-      "methodology": "ACM0002 Grid-connected electricity generation from renewable sources",
+      "methodology": null,
       "state": "Maharashtra",
       "district": null,
       "lat": 19.35735,
@@ -3406,7 +3406,7 @@
       "name": "75 MW Mirzapur Solar Power Project",
       "registry": "GOLD",
       "developer": "Kosher Climate India Pvt Ltd.",
-      "methodology": "ACM0002 Grid-connected electricity generation from renewable sources",
+      "methodology": null,
       "state": null,
       "district": null,
       "lat": null,
@@ -3515,7 +3515,7 @@
       "id": "GS7761",
       "name": "250 MW Solar Power Project by Clean Solar Power Jodhpur Pvt. Ltd",
       "registry": "GOLD",
-      "developer": "CLEAN SOLAR POWER (JODHPUR) PRIVATE LIMITED (Suspended: Account Fee)",
+      "developer": "CLEAN SOLAR POWER (JODHPUR) PRIVATE LIMITED",
       "methodology": null,
       "state": null,
       "district": "Jodhpur",
@@ -3659,7 +3659,7 @@
       "name": "Bundled wind power project in the state of Gujarat",
       "registry": "GOLD",
       "developer": "Sembcorp Green Infra Private Limited",
-      "methodology": "AMS-I.D. Grid connected renewable electricity generation",
+      "methodology": null,
       "state": "Gujarat",
       "district": null,
       "lat": 23.54124,
@@ -4220,7 +4220,7 @@
       "name": "Installation of Household Biogas plants in Punjab - 1",
       "registry": "GOLD",
       "developer": "GRENEITY INFOCOM SERVICE PRIVATE LIMITED",
-      "methodology": "AMS-I.E. Switch from non-renewable biomass for thermal applications by the user",
+      "methodology": null,
       "state": "Punjab",
       "district": null,
       "lat": 30.40656,
@@ -4231,7 +4231,7 @@
       "name": "Installation of Household Biogas plants in various states of India",
       "registry": "GOLD",
       "developer": "GRENEITY INFOCOM SERVICE PRIVATE LIMITED",
-      "methodology": "AMS-I.E. Switch from non-renewable biomass for thermal applications by the user",
+      "methodology": null,
       "state": null,
       "district": null,
       "lat": null,
@@ -4242,7 +4242,7 @@
       "name": "Installation of Household biogas plants in India",
       "registry": "GOLD",
       "developer": "GRENEITY INFOCOM SERVICE PRIVATE LIMITED",
-      "methodology": "AMS-I.E. Switch from non-renewable biomass for thermal applications by the user",
+      "methodology": null,
       "state": null,
       "district": null,
       "lat": null,
@@ -4363,7 +4363,7 @@
       "name": "GS11450 - MicroEnergy Credits – Microfinance for Clean Energy Product Lines – India - CPA 04 - GS11476",
       "registry": "GOLD",
       "developer": "MicroEnergy Credits",
-      "methodology": "GS TPDDTEC Reduced emissions from cooking and heating – technologies and practices to displace decentralized thermal energy consumption",
+      "methodology": "AMS-III.AR. Substituting fossil fuel based lighting with LED/CFL lighting systems",
       "state": null,
       "district": null,
       "lat": null,
@@ -4374,7 +4374,7 @@
       "name": "GS11450 - MicroEnergy Credits – Microfinance for Clean Energy Product Lines – India - CPA 07 - GS11477",
       "registry": "GOLD",
       "developer": "MicroEnergy Credits",
-      "methodology": "AMS-III.AR. Substituting fossil fuel based lighting with LED/CFL lighting systems",
+      "methodology": null,
       "state": null,
       "district": null,
       "lat": null,
@@ -4418,7 +4418,7 @@
       "name": "GS11450 - MicroEnergy Credits – Microfinance for Clean Energy Product Lines – India - CPA 11 - GS11481",
       "registry": "GOLD",
       "developer": "MicroEnergy Credits",
-      "methodology": "GS TPDDTEC Reduced emissions from cooking and heating – technologies and practices to displace decentralized thermal energy consumption",
+      "methodology": "AMS-III.AR. Substituting fossil fuel based lighting with LED/CFL lighting systems",
       "state": null,
       "district": null,
       "lat": null,
@@ -5067,7 +5067,7 @@
       "name": "GS11450 - MicroEnergy Credits – Microfinance for Clean Energy Product Lines – India - CPA 35 - GS11894",
       "registry": "GOLD",
       "developer": "MicroEnergy Credits",
-      "methodology": "GS TPDDTEC Reduced emissions from cooking and heating – technologies and practices to displace decentralized thermal energy consumption",
+      "methodology": "AMS-I.A. Electricity generation by the user",
       "state": null,
       "district": null,
       "lat": null,
@@ -5210,7 +5210,7 @@
       "name": "Smokeless Energy efficient cookstoves distribution in Rural India-2",
       "registry": "GOLD",
       "developer": "GRENEITY INFOCOM SERVICE PRIVATE LIMITED",
-      "methodology": "GS TPDDTEC Reduced emissions from cooking and heating – technologies and practices to displace decentralized thermal energy consumption",
+      "methodology": null,
       "state": null,
       "district": null,
       "lat": null,
@@ -5694,7 +5694,7 @@
       "name": "CIC Safe Drinking Water Program",
       "registry": "GOLD",
       "developer": "CARBON IMPACT CAPITAL PTE. LTD.",
-      "methodology": "GS Methodology for emission reductions from safe drinking water supply",
+      "methodology": null,
       "state": null,
       "district": null,
       "lat": null,
@@ -6035,7 +6035,7 @@
       "name": "VPA1: Water and Climate Action Bundelkhand India",
       "registry": "GOLD",
       "developer": "CARBON IMPACT CAPITAL PTE. LTD.",
-      "methodology": "GS Methodology for emission reductions from safe drinking water supply",
+      "methodology": null,
       "state": null,
       "district": null,
       "lat": null,
@@ -6956,7 +6956,7 @@
     },
     {
       "id": "GS12837",
-      "name": "GS12572 VPA 04 Sustainable Paddy Cultivation Initiative in India",
+      "name": "GS12837 PA: Sustainable Paddy Cultivation Initiative in India",
       "registry": "GOLD",
       "developer": "ERDA ILLUMINE LOW CARBON SOLUTIONS PRIVATE LIMITED",
       "methodology": null,
@@ -7385,7 +7385,7 @@
     },
     {
       "id": "GS23173",
-      "name": "GS 23173 VPA-9",
+      "name": "GS13047 VPA-9 – Improved Cook Stoves in India",
       "registry": "GOLD",
       "developer": "ERDA ILLUMINE LOW CARBON SOLUTIONS PRIVATE LIMITED",
       "methodology": null,
@@ -8113,7 +8113,7 @@
       "id": "ISOprj_1KC8T0EGS1S0H36R",
       "name": "Project Agneerath",
       "registry": "ISO",
-      "developer": "Earthrevive Technologies",
+      "developer": "Varaha",
       "methodology": "Biochar Production and Storage",
       "state": "Maharashtra",
       "district": null,
@@ -8154,6 +8154,17 @@
       "lon": 79.01815
     },
     {
+      "id": "ISOprj_1KMMPMZJV1S0H2YW",
+      "name": "Chara Mattampally",
+      "registry": "ISO",
+      "developer": "Sow & Reap Chara",
+      "methodology": "Biochar Production and Storage",
+      "state": null,
+      "district": null,
+      "lat": null,
+      "lon": null
+    },
+    {
       "id": "ISOprj_1KNRMXT1M1S0XG77",
       "name": "Kalinga Restoration Project",
       "registry": "ISO",
@@ -8190,8 +8201,19 @@
       "id": "ISOprj_1KRAVH8Y81S0WQ8Z",
       "name": "Project Bhumisara",
       "registry": "ISO",
-      "developer": "Earthrevive Technologies",
+      "developer": "Varaha",
       "methodology": "Biochar Production and Storage",
+      "state": null,
+      "district": null,
+      "lat": null,
+      "lon": null
+    },
+    {
+      "id": "ISOprj_1KT1H7QB71S0NVJV",
+      "name": "Climate smart rice farming in India",
+      "registry": "ISO",
+      "developer": "Mitti Labs",
+      "methodology": "Rice Methane Reduction",
       "state": null,
       "district": null,
       "lat": null,
@@ -8201,7 +8223,18 @@
       "id": "ISOprj_1KXZV12FG1S0M4XP",
       "name": "Project Kalki - Facility 1",
       "registry": "ISO",
-      "developer": "Earthrevive Technologies",
+      "developer": "Varaha",
+      "methodology": "Biochar Production and Storage",
+      "state": null,
+      "district": null,
+      "lat": null,
+      "lon": null
+    },
+    {
+      "id": "ISOprj_1KY9E14C61S01ZXD",
+      "name": "Industrial Bhuj Facility - 1",
+      "registry": "ISO",
+      "developer": "Varaha",
       "methodology": "Biochar Production and Storage",
       "state": null,
       "district": null,
@@ -16242,7 +16275,7 @@
       "id": "VCS2752",
       "name": "Waste Energy project in Andhra Pradesh & Rajasthan",
       "registry": "VCS",
-      "developer": "MAHINDRA WASTE TO ENERGY SOLUTIONS LTD.",
+      "developer": "Multiple Project Proponents",
       "methodology": "AMS-III.AO. Methane recovery through controlled anaerobic digestion; AMS-III.F. Avoidance of methane emissions through composting",
       "state": "Rajasthan",
       "district": "Udaipur",
@@ -16651,8 +16684,8 @@
       "registry": "VCS",
       "developer": "Multiple Project Proponents",
       "methodology": "VMR0006 Energy Efficiency and Fuel Switch Measures in Thermal Applications",
-      "state": null,
-      "district": null,
+      "state": "Madhya Pradesh",
+      "district": "Dhar",
       "lat": null,
       "lon": null
     },
@@ -18057,7 +18090,7 @@
       "id": "VCS3562",
       "name": "Agroforestry plantations in India",
       "registry": "VCS",
-      "developer": "Shivbhadra Agro Private LTD",
+      "developer": "Shivbhadra Agro Private LTD (PP)",
       "methodology": "AR-ACM0003 Afforestation and reforestation of lands except wetlands",
       "state": "Gujarat",
       "district": "Banaskantha",
@@ -18377,7 +18410,7 @@
       "name": "Strengthening rural livelihood through carbon finance to agroforestry practices in Saharanpur Forest Circle of Uttar Pradesh",
       "registry": "VCS",
       "developer": "Department of Environment, Forest and Climate Change, Government of Uttar Pradesh",
-      "methodology": "AR-ACM0003 Afforestation and reforestation of lands except wetlands",
+      "methodology": "AR-AMS0007 Afforestation and reforestation project activities implemented on lands other than wetlands",
       "state": null,
       "district": null,
       "lat": null,
@@ -19598,7 +19631,7 @@
       "name": "MAHARASHTRA AND GUJARAT INITIATIVE FOR REGENERATIVE AGRICULTURE AND INCOME CREATION",
       "registry": "VCS",
       "developer": "Grow Indigo Private Ltd (PP)",
-      "methodology": "VM0042 Methodology for Improved Agricultural Land Management",
+      "methodology": "VM0042 Methodology for Improved Agricultural Land Management; VM0042 Methodology for Improved Agricultural Land Management",
       "state": "Maharashtra",
       "district": "Aurangabad",
       "lat": null,
@@ -21222,17 +21255,6 @@
       "lon": 85.6353
     },
     {
-      "id": "VCS5719",
-      "name": "Regenerative Agroforestry for Climate Resilience and Sustainable Livelihoods in India",
-      "registry": "VCS",
-      "developer": "Society of the upliftment of villagers and development of Himalyan areas (PP)",
-      "methodology": "VM0047 Afforestation, Reforestation, and Revegetation",
-      "state": null,
-      "district": null,
-      "lat": null,
-      "lon": null
-    },
-    {
       "id": "VCS5721",
       "name": "SusBDe Grouped Waste to CBG Project",
       "registry": "VCS",
@@ -21284,17 +21306,6 @@
       "methodology": "VM0047 Afforestation, Reforestation, and Revegetation",
       "state": "Uttar Pradesh",
       "district": "Hardoi",
-      "lat": null,
-      "lon": null
-    },
-    {
-      "id": "VCS5830",
-      "name": "Kasturi Electricals and Engineering",
-      "registry": "VCS",
-      "developer": "KASTURI ELECTRICALS AND ENGINEERING (PP)",
-      "methodology": "AMS-I.D. Grid connected renewable electricity generation",
-      "state": null,
-      "district": null,
       "lat": null,
       "lon": null
     },
@@ -21442,17 +21453,6 @@
       "lon": 79.726
     },
     {
-      "id": "VCS5964",
-      "name": "Afforestation and Reforestation Project for Climate Change Mitigation",
-      "registry": "VCS",
-      "developer": "Net Zero Goal Private Limited (PP)",
-      "methodology": "VM0047 Afforestation, Reforestation, and Revegetation",
-      "state": null,
-      "district": null,
-      "lat": null,
-      "lon": null
-    },
-    {
       "id": "VCS5966",
       "name": "Nature Based Carbon Finance project in Meghalaya",
       "registry": "VCS",
@@ -21539,17 +21539,6 @@
       "district": "Khargone / West Nimar",
       "lat": 21.90287,
       "lon": 75.80691
-    },
-    {
-      "id": "VCS6017",
-      "name": "EV Project by Astranova Mobility",
-      "registry": "VCS",
-      "developer": "Astranova Mobility Private Limited",
-      "methodology": "AMS-III.C. Emission reductions by electric and hybrid vehicles; VMR0014 Electric and Hybrid Vehicles and Mobile Machinery",
-      "state": null,
-      "district": null,
-      "lat": null,
-      "lon": null
     },
     {
       "id": "VCS6028",
@@ -21720,7 +21709,7 @@
       "id": "VCS6097",
       "name": "Wind Solar Hybrid Renewable Energy Project by Hero Future Energies in Karnataka",
       "registry": "VCS",
-      "developer": "Hero Future Energies Private Limited (PP)",
+      "developer": "Clean Renewable Energy KK 1A Private Limited (PP)",
       "methodology": "VMR0017 Grid-connected electricity generation from renewable sources",
       "state": "Andhra Pradesh",
       "district": "Kurnool",
@@ -21801,8 +21790,8 @@
       "methodology": "VM0047 Afforestation, Reforestation, and Revegetation",
       "state": "Andhra Pradesh",
       "district": "Ananthapur",
-      "lat": 14.84966,
-      "lon": 77.50059
+      "lat": 14.84905,
+      "lon": 77.5011
     },
     {
       "id": "VCS6134",
@@ -21849,6 +21838,28 @@
       "lon": 76.218
     },
     {
+      "id": "VCS6145",
+      "name": "UPL's Low Methane Rice Program in India",
+      "registry": "VCS",
+      "developer": "UPL Sustainable Agri Solutions Limited (PP)",
+      "methodology": "VMD0051 Methods for Monitoring of Carbon Stock Changes and Greenhouse Gas Emissions and Removals in Tidal Wetland Restoration and Conservation Project Activities (M-TW)",
+      "state": "Maharashtra",
+      "district": "Parbhani",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "id": "VCS6146",
+      "name": "ProClimate Agriculture and Agroforestry Project - Karnataka",
+      "registry": "VCS",
+      "developer": "Proclime Services Private Limited (PP)",
+      "methodology": "VM0042 Methodology for Improved Agricultural Land Management",
+      "state": "Karnataka",
+      "district": "Kodagu / Coorg",
+      "lat": null,
+      "lon": null
+    },
+    {
       "id": "VCS6149",
       "name": "Waste to Compressed BioGas (CBG) Plant 250 TPD at Coimbatore by Refex CBG SPV (Coimbatore)Limited",
       "registry": "VCS",
@@ -21882,6 +21893,17 @@
       "lon": 73.54489
     },
     {
+      "id": "VCS6159",
+      "name": "Solarcraft Power India 14 Private Limited",
+      "registry": "VCS",
+      "developer": "Solarcraft Power India 14 Private Limited (PP)",
+      "methodology": "VMR0017 Grid-connected electricity generation from renewable sources",
+      "state": "Gujarat",
+      "district": "Bhavnagar",
+      "lat": 21.528,
+      "lon": 71.9955
+    },
+    {
       "id": "VCS6161",
       "name": "Agroforestry for Climate and Communities",
       "registry": "VCS",
@@ -21889,8 +21911,8 @@
       "methodology": "VM0047 Afforestation, Reforestation, and Revegetation",
       "state": "Maharashtra",
       "district": "Wardha",
-      "lat": 20.59,
-      "lon": 78.96
+      "lat": null,
+      "lon": null
     },
     {
       "id": "VCS6162",
@@ -21935,11 +21957,267 @@
       "district": "Jodhpur",
       "lat": 27.54586,
       "lon": 72.46756
+    },
+    {
+      "id": "VCS6169",
+      "name": "Beetle Regen: Scaling Low-Emission Regenerative Agriculture through Improved Agricultural Land Management",
+      "registry": "VCS",
+      "developer": "Asvata Climate Solutions Private Limited (PP),BEETLE REGEN SOLUTIONS  (PP)",
+      "methodology": "VM0042 Methodology for Improved Agricultural Land Management",
+      "state": "Maharashtra",
+      "district": "Nagpur",
+      "lat": 21.42849,
+      "lon": 78.6277
+    },
+    {
+      "id": "VCS6197",
+      "name": "Smallholder Farmer Livelihoods with Agroforestry",
+      "registry": "VCS",
+      "developer": "Archipel India Private Limited (PP)",
+      "methodology": "VM0047 Afforestation, Reforestation, and Revegetation",
+      "state": null,
+      "district": null,
+      "lat": null,
+      "lon": null
+    },
+    {
+      "id": "VCS6198",
+      "name": "Agro Forestry Plantation for Carbon Removal Project in Maharashtra",
+      "registry": "VCS",
+      "developer": "Kisanvishaw Agro Forestry Private Limited (PP)",
+      "methodology": "VM0047 Afforestation, Reforestation, and Revegetation",
+      "state": "Maharashtra",
+      "district": "Wardha",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "id": "VCS6203",
+      "name": "Emission Reductions through Marine Food Waste Recovery, Kerala, India",
+      "registry": "VCS",
+      "developer": "NPM BIO MARINE (PP)",
+      "methodology": "VM0046 Methodology for Reducing Food Loss and Waste",
+      "state": "Kerala",
+      "district": "Palakkad",
+      "lat": 10.78373,
+      "lon": 76.77517
+    },
+    {
+      "id": "VCS6205",
+      "name": "Responsible Rice Program- Project Samruddhi",
+      "registry": "VCS",
+      "developer": "String Bio Private Limited (PP)",
+      "methodology": "VM0051 Improved Management in Rice Production Systems",
+      "state": "Maharashtra",
+      "district": "Wardha",
+      "lat": 20.5937,
+      "lon": 78.9629
+    },
+    {
+      "id": "VCS6207",
+      "name": "Advancing Clean Household Energy in Meghalaya",
+      "registry": "VCS",
+      "developer": "EY Global Delivery Services India LLP (PP)",
+      "methodology": "VM0050 Energy Efficiency and Fuel-Switch Measures in Cookstoves",
+      "state": "Meghalaya",
+      "district": "West Garo Hills",
+      "lat": 25.42596,
+      "lon": 89.96268
+    },
+    {
+      "id": "VCS6208",
+      "name": "Hybrid Power Project by YN Power Dharashiv (MH) Private Limited",
+      "registry": "VCS",
+      "developer": "YN Power Dharashiv (MH) Private Limited (PP)",
+      "methodology": "VMR0017 Grid-connected electricity generation from renewable sources",
+      "state": "Maharashtra",
+      "district": "Osmanabad",
+      "lat": 17.96,
+      "lon": 76.53
+    },
+    {
+      "id": "VCS6210",
+      "name": "SOLAR PV POWER PROJECT BY ACME IN RAJASTHAN",
+      "registry": "VCS",
+      "developer": "ACME Dhaulpur Powertech Private Limited (PP),ACME Raisar Solar Energy Private Limited (PP)",
+      "methodology": "VMR0017 Grid-connected electricity generation from renewable sources",
+      "state": "Rajasthan",
+      "district": "Jaisalmer",
+      "lat": 26.91,
+      "lon": 71.56
+    },
+    {
+      "id": "VCS6213",
+      "name": "Solar power project by ACME in Pokhran, Rajasthan",
+      "registry": "VCS",
+      "developer": "ACME Solar Holdings Limited (PP)",
+      "methodology": "VMR0017 Grid-connected electricity generation from renewable sources",
+      "state": "Rajasthan",
+      "district": "Jaisalmer",
+      "lat": 26.90769,
+      "lon": 71.53929
+    },
+    {
+      "id": "VCS6214",
+      "name": "Wind power project by Acme in Surendra Nagar, Gujarat",
+      "registry": "VCS",
+      "developer": "ACME Solar Holdings Limited (PP)",
+      "methodology": "VMR0017 Grid-connected electricity generation from renewable sources",
+      "state": "Gujarat",
+      "district": "Surendranagar",
+      "lat": 22.3917,
+      "lon": 71.3498
+    },
+    {
+      "id": "VCS6222",
+      "name": "Solar BESS project by ACME",
+      "registry": "VCS",
+      "developer": "ACME PLATINUM URJA PRIVATE LIMITED (PP)",
+      "methodology": "ACM0002 Grid-connected electricity generation from renewable sources; VMR0017 Grid-connected electricity generation from renewable sources",
+      "state": "Karnataka",
+      "district": "Tumkur",
+      "lat": 14.2,
+      "lon": 77.22189
+    },
+    {
+      "id": "VCS6225",
+      "name": "400 MW solar project in Rajasthan by  ABC Renewable Energy (RJ-02)  Private Limited",
+      "registry": "VCS",
+      "developer": "ABC Renewable Energy RJ-02 Pvt Ltd (PP)",
+      "methodology": "VMR0017 Grid-connected electricity generation from renewable sources",
+      "state": "Rajasthan",
+      "district": "Barmer",
+      "lat": 26.28,
+      "lon": 71.14
+    },
+    {
+      "id": "VCS6253",
+      "name": "Project Vruksha: Community Agroforestry and Livelihood Program in India",
+      "registry": "VCS",
+      "developer": "SOW AND REAP AGRO PVT LTD (PP)",
+      "methodology": "VM0047 Afforestation, Reforestation, and Revegetation",
+      "state": null,
+      "district": null,
+      "lat": null,
+      "lon": null
+    },
+    {
+      "id": "VCS6257",
+      "name": "Captive solar power project in India by Shree Cement",
+      "registry": "VCS",
+      "developer": "Shree Cement Limited",
+      "methodology": "AM0123 Renewable energy generation for captive use; AMS-I.F. Renewable electricity generation for captive use and mini-grid",
+      "state": "Rajasthan",
+      "district": "Jodhpur",
+      "lat": 27.00558,
+      "lon": 73.04919
+    },
+    {
+      "id": "VCS6264",
+      "name": "Wind power project by Juniper Green Kite Private Limited",
+      "registry": "VCS",
+      "developer": "JUNIPER GREEN KITE PRIVATE LIMITED (PP)",
+      "methodology": "VMR0017 Grid-connected electricity generation from renewable sources",
+      "state": "Gujarat",
+      "district": "Jamnagar",
+      "lat": 22.08697,
+      "lon": 69.22053
+    },
+    {
+      "id": "VCS6265",
+      "name": "Hybrid Project by Juniper Green Spark Ten Private Limited",
+      "registry": "VCS",
+      "developer": "JUNIPER GREEN SPARK TEN PRIVATE LIMITED (PP)",
+      "methodology": "VMR0017 Grid-connected electricity generation from renewable sources",
+      "state": "Maharashtra",
+      "district": "Solapur",
+      "lat": 17.58829,
+      "lon": 76.17297
+    },
+    {
+      "id": "VCS6280",
+      "name": "ASVATA Anant Van",
+      "registry": "VCS",
+      "developer": "Asvata Climate Solutions Private Limited (PP)",
+      "methodology": "VM0047 Afforestation, Reforestation, and Revegetation",
+      "state": "Jharkhand",
+      "district": "Singhbhum",
+      "lat": 22.86048,
+      "lon": 86.37648
+    },
+    {
+      "id": "VCS6289",
+      "name": "INTEGRATED NATURE-BASED  AGROFORESTRY FOR CLIMATE ACTION  AND RURAL PROSPERITY BY SHIVBHADRA  AGRO PVT. LTD. (SAPL)",
+      "registry": "VCS",
+      "developer": "Shivbhadra Agro Private LTD (PP)",
+      "methodology": "VM0047 Afforestation, Reforestation, and Revegetation",
+      "state": "Gujarat",
+      "district": "Amreli",
+      "lat": 21.0347,
+      "lon": 71.21709
+    },
+    {
+      "id": "VCS6291",
+      "name": "Solar Power Project in Hingoli Maharashtra",
+      "registry": "VCS",
+      "developer": "Tata Power Renewable Energy Limited (PP)",
+      "methodology": "VMR0017 Grid-connected electricity generation from renewable sources",
+      "state": "Maharashtra",
+      "district": "Parbhani",
+      "lat": 19.6833,
+      "lon": 77.0842
+    },
+    {
+      "id": "VCS6293",
+      "name": "Solar Power Project in Solapur Maharashtra",
+      "registry": "VCS",
+      "developer": "Tata Power Renewable Energy Limited (PP)",
+      "methodology": "VMR0017 Grid-connected electricity generation from renewable sources",
+      "state": "Maharashtra",
+      "district": "Solapur",
+      "lat": 17.5775,
+      "lon": 76.0675
+    },
+    {
+      "id": "VCS6296",
+      "name": "90 MW Wind Project by Juniper Green kite Private Limited",
+      "registry": "VCS",
+      "developer": "JUNIPER GREEN KITE PRIVATE LIMITED (PP)",
+      "methodology": "VMR0017 Grid-connected electricity generation from renewable sources",
+      "state": "Gujarat",
+      "district": "Jamnagar",
+      "lat": 22.08729,
+      "lon": 69.22019
+    },
+    {
+      "id": "VCS6321",
+      "name": "Carbon Kisan Connect",
+      "registry": "VCS",
+      "developer": "REHRA MAHILA KISAN FARMER PRODUCER COMPANY LIMITED (PP)",
+      "methodology": "VM0042 Methodology for Improved Agricultural Land Management",
+      "state": "Uttar Pradesh",
+      "district": "Gorakhpur",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "id": "VCS6328",
+      "name": "Community-Based Agroforestry and Carbon Sequestration Project in Maharashtra",
+      "registry": "VCS",
+      "developer": "EARTH MAA LLC (PP)",
+      "methodology": "VM0047 Afforestation, Reforestation, and Revegetation",
+      "state": "Maharashtra",
+      "district": "Ratnagiri",
+      "lat": 16.70618,
+      "lon": 73.78521
     }
   ],
   "developers": [
     {
       "name": "3R Management (P) Ltd"
+    },
+    {
+      "name": "ABC Renewable Energy RJ-02 Pvt Ltd (PP)"
     },
     {
       "name": "ACB (INDIA) LIMITED (PP)"
@@ -21952,6 +22230,15 @@
     },
     {
       "name": "ACME Cleantech Solutions Private Limited"
+    },
+    {
+      "name": "ACME Dhaulpur Powertech Private Limited (PP),ACME Raisar Solar Energy Private Limited (PP)"
+    },
+    {
+      "name": "ACME PLATINUM URJA PRIVATE LIMITED (PP)"
+    },
+    {
+      "name": "ACME Solar Holdings Limited (PP)"
     },
     {
       "name": "ACME Solar Technologies (Gujarat) Private Limited"
@@ -22083,6 +22370,9 @@
       "name": "Archipel India Foundation"
     },
     {
+      "name": "Archipel India Private Limited (PP)"
+    },
+    {
       "name": "Arhyama Solar Power Private Limited"
     },
     {
@@ -22098,10 +22388,10 @@
       "name": "Assam Environment and Forest Department (AEFD)"
     },
     {
-      "name": "Astranova Mobility Private Limited"
+      "name": "Asvata Climate Solutions Private Limited (PP)"
     },
     {
-      "name": "Asvata Climate Solutions Private Limited (PP)"
+      "name": "Asvata Climate Solutions Private Limited (PP),BEETLE REGEN SOLUTIONS  (PP)"
     },
     {
       "name": "Auro Mira Bio Energy Madurai Limited (PP)"
@@ -22254,7 +22544,7 @@
       "name": "CLEAN SOLAR POWER (BHADLA) PRIVATE LIMITED"
     },
     {
-      "name": "CLEAN SOLAR POWER (JODHPUR) PRIVATE LIMITED (Suspended: Account Fee)"
+      "name": "CLEAN SOLAR POWER (JODHPUR) PRIVATE LIMITED"
     },
     {
       "name": "CLIMATE IMPACT PARTNERS (PROJECT PANNA) LIMITED (PP)"
@@ -22333,6 +22623,9 @@
     },
     {
       "name": "Clean Max Enviro Energy Solutions Ltd"
+    },
+    {
+      "name": "Clean Renewable Energy KK 1A Private Limited (PP)"
     },
     {
       "name": "Clean Solar Power (Dhar) Private Limited"
@@ -22498,9 +22791,6 @@
     },
     {
       "name": "Earth Carbon Foundation."
-    },
-    {
-      "name": "Earthrevive Technologies"
     },
     {
       "name": "Earthtree Enviro"
@@ -22866,6 +23156,9 @@
       "name": "Hindustan Zinc Limited (PP)"
     },
     {
+      "name": "Hindustan Zinc Limited (Suspended: Account Fee)"
+    },
+    {
       "name": "Hira Steels Ltd. (PP)"
     },
     {
@@ -23010,6 +23303,12 @@
       "name": "JSW NEO ENERGY LIMITED (PP)"
     },
     {
+      "name": "JUNIPER GREEN KITE PRIVATE LIMITED (PP)"
+    },
+    {
+      "name": "JUNIPER GREEN SPARK TEN PRIVATE LIMITED (PP)"
+    },
+    {
       "name": "Jain Irrigation Systems Ltd. (PP)"
     },
     {
@@ -23044,9 +23343,6 @@
     },
     {
       "name": "KANDHARI BEVERAGES PRIVATE LIMITED (PP)"
-    },
-    {
-      "name": "KASTURI ELECTRICALS AND ENGINEERING (PP)"
     },
     {
       "name": "KENT RO SYSTEMS LIMITED LTD"
@@ -23110,6 +23406,9 @@
     },
     {
       "name": "Kirti Johri"
+    },
+    {
+      "name": "Kisanvishaw Agro Forestry Private Limited (PP)"
     },
     {
       "name": "Kishangarh Hi-tech Textile Park Ltd"
@@ -23367,6 +23666,9 @@
       "name": "MicroEnergy Credits Corp (PP)"
     },
     {
+      "name": "Mitti Labs"
+    },
+    {
       "name": "Mitti Labs Limited"
     },
     {
@@ -23412,6 +23714,9 @@
       "name": "NHPC Ltd (PP)"
     },
     {
+      "name": "NPM BIO MARINE (PP)"
+    },
+    {
       "name": "NRS Bio Fuel Energies LLP (PP)"
     },
     {
@@ -23440,9 +23745,6 @@
     },
     {
       "name": "Nectar Lifesciences Ltd"
-    },
-    {
-      "name": "Net Zero Goal Private Limited (PP)"
     },
     {
       "name": "New Agri Bio Energy Producer Co. Ltd, Saharanpur"
@@ -23599,6 +23901,9 @@
     },
     {
       "name": "RDM Care (India) Private Limited"
+    },
+    {
+      "name": "REHRA MAHILA KISAN FARMER PRODUCER COMPANY LIMITED (PP)"
     },
     {
       "name": "REI Agro Limited (PP)"
@@ -23889,7 +24194,7 @@
       "name": "Shillong Bamboo"
     },
     {
-      "name": "Shivbhadra Agro Private LTD"
+      "name": "Shivbhadra Agro Private LTD (PP)"
     },
     {
       "name": "Shree Cement Limited"
@@ -23940,6 +24245,9 @@
       "name": "SolarArise India Projects Pvt. Ltd. (PP)"
     },
     {
+      "name": "Solarcraft Power India 14 Private Limited (PP)"
+    },
+    {
       "name": "Solarcraft Power India 15 Private Limited (PP)"
     },
     {
@@ -23959,6 +24267,9 @@
     },
     {
       "name": "South Pole Ltd SCV"
+    },
+    {
+      "name": "Sow & Reap Chara"
     },
     {
       "name": "Sow and Reap Agro Private Limited"
@@ -23989,6 +24300,9 @@
     },
     {
       "name": "Sterlite Industries (India) Limited (PP)"
+    },
+    {
+      "name": "String Bio Private Limited (PP)"
     },
     {
       "name": "Sukhbir Agro Energy Limited"
@@ -24111,6 +24425,9 @@
       "name": "UPGRID SOLUTIONS PRIVATE LIMITED (PP)"
     },
     {
+      "name": "UPL Sustainable Agri Solutions Limited (PP)"
+    },
+    {
       "name": "Udaipur Urja Initiatives"
     },
     {
@@ -24172,6 +24489,9 @@
     },
     {
       "name": "Vandana Ispat Limited"
+    },
+    {
+      "name": "Varaha"
     },
     {
       "name": "Varaha Climate AG Private Limited"
@@ -24261,6 +24581,9 @@
       "name": "YASHWANTRAO MOHITE KRISHNA SSK LTD, RETHARE BK. (PP)"
     },
     {
+      "name": "YN Power Dharashiv (MH) Private Limited (PP)"
+    },
+    {
       "name": "Yamuna Power & Infrastructure Limited (PP)"
     },
     {
@@ -24300,6 +24623,9 @@
     },
     {
       "name": "ACM0002 Grid-connected electricity generation from renewable sources; AMS-I.D. Grid connected renewable electricity generation; AMS-I.F. Renewable electricity generation for captive use and mini-grid"
+    },
+    {
+      "name": "ACM0002 Grid-connected electricity generation from renewable sources; VMR0017 Grid-connected electricity generation from renewable sources"
     },
     {
       "name": "ACM0003 Partial substitution of fossil fuels in cement or quicklime manufacture"
@@ -24518,9 +24844,6 @@
       "name": "AMS-III.C. Emission reductions by electric and hybrid vehicles"
     },
     {
-      "name": "AMS-III.C. Emission reductions by electric and hybrid vehicles; VMR0014 Electric and Hybrid Vehicles and Mobile Machinery"
-    },
-    {
       "name": "AMS-III.D. Methane recovery in animal manure management systems"
     },
     {
@@ -24617,6 +24940,9 @@
       "name": "Other"
     },
     {
+      "name": "Rice Methane Reduction"
+    },
+    {
       "name": "VM0007 REDD+ Methodology Framework (REDD-MF)"
     },
     {
@@ -24641,7 +24967,13 @@
       "name": "VM0042 Methodology for Improved Agricultural Land Management"
     },
     {
+      "name": "VM0042 Methodology for Improved Agricultural Land Management; VM0042 Methodology for Improved Agricultural Land Management"
+    },
+    {
       "name": "VM0044 Methodology for Biochar Utilization in Soil and Non-Soil Applications"
+    },
+    {
+      "name": "VM0046 Methodology for Reducing Food Loss and Waste"
     },
     {
       "name": "VM0047 Afforestation, Reforestation, and Revegetation"
@@ -24654,6 +24986,9 @@
     },
     {
       "name": "VM0051 Improved Management in Rice Production Systems"
+    },
+    {
+      "name": "VMD0051 Methods for Monitoring of Carbon Stock Changes and Greenhouse Gas Emissions and Removals in Tidal Wetland Restoration and Conservation Project Activities (M-TW)"
     },
     {
       "name": "VMR0006 Energy Efficiency and Fuel Switch Measures in Thermal Applications"
