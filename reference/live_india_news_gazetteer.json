@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T05:11:47Z",
+  "generated_at": "2026-12-25T20:42:33Z",
   "source": "India VCM Explorer corrected administrative boundaries",
   "states": [
     {
@@ -1793,7 +1793,7 @@
     },
     {
       "district": "Data Not Available",
-      "state": "Jammu and Kashmir",
+      "state": "Ladakh",
       "lat": 34.9182,
       "lon": 75.5689,
       "aliases": []
@@ -1821,7 +1821,7 @@
     },
     {
       "district": "Kargil",
-      "state": "Jammu and Kashmir",
+      "state": "Ladakh",
       "lat": 33.8812,
       "lon": 76.4507,
       "aliases": []
@@ -1856,7 +1856,7 @@
     },
     {
       "district": "Leh (ladakh)",
-      "state": "Jammu and Kashmir",
+      "state": "Ladakh",
       "lat": 34.169,
       "lon": 78.0777,
       "aliases": []
@@ -3102,7 +3102,7 @@
     },
     {
       "district": "Mahe",
-      "state": "Puducherry",
+      "state": "Kerala",
       "lat": 11.7355,
       "lon": 75.5413,
       "aliases": []
@@ -3123,7 +3123,7 @@
     },
     {
       "district": "Yanam",
-      "state": "Puducherry",
+      "state": "Andhra Pradesh",
       "lat": 16.7322,
       "lon": 82.2084,
       "aliases": []

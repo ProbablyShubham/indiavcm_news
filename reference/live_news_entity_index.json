@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T05:11:47Z",
+  "generated_at": "2026-12-25T20:42:33Z",
   "projects": [
     {
       "id": "GS343",
@@ -9,7 +9,7 @@
       "developer": "South Pole Ltd",
       "methodology": "AMS-I.D. Grid connected renewable electricity generation",
       "state": "Karnataka",
-      "district": "Dharwad",
+      "district": null,
       "lat": 15.317,
       "lon": 75.713
     },
@@ -42,7 +42,7 @@
       "developer": "Agricultural Development and Training Society",
       "methodology": "AMS-I.E. Switch from non-renewable biomass for thermal applications by the user",
       "state": "Karnataka",
-      "district": "Dharwad",
+      "district": null,
       "lat": 15.3173,
       "lon": 75.7139
     },
@@ -52,7 +52,7 @@
       "registry": "GOLD",
       "developer": "Kalpataru Power Transmission Limited",
       "methodology": "AMS-I.D. Grid connected renewable electricity generation",
-      "state": null,
+      "state": "Rajasthan",
       "district": "Tonk",
       "lat": 25.90988,
       "lon": 75.99929
@@ -118,8 +118,8 @@
       "registry": "GOLD",
       "developer": "GoodPlanet",
       "methodology": "GS Methodology For Animal Waste Managment And Biogas Application",
-      "state": null,
-      "district": "Hassan",
+      "state": "Karnataka",
+      "district": "Kodagu / Coorg",
       "lat": 12.51131,
       "lon": 75.93413
     },
@@ -129,7 +129,7 @@
       "registry": "GOLD",
       "developer": "Kalpataru Power Transmission Limited",
       "methodology": "AMS-I.D. Grid connected renewable electricity generation",
-      "state": null,
+      "state": "Rajasthan",
       "district": "Tonk",
       "lat": 25.8667,
       "lon": 76.0667
@@ -151,7 +151,7 @@
       "registry": "GOLD",
       "developer": "myclimate Foundation",
       "methodology": "AMS-I.C. Thermal energy production with or without electricity",
-      "state": null,
+      "state": "Karnataka",
       "district": "Kolar",
       "lat": 13.09,
       "lon": 78.11
@@ -338,7 +338,7 @@
       "registry": "GOLD",
       "developer": "Udaipur Urja Initiatives",
       "methodology": "AMS-II.G. Energy efficiency measures in thermal applications of non-renewable biomass",
-      "state": null,
+      "state": "Rajasthan",
       "district": "Udaipur",
       "lat": 23.98333,
       "lon": 73.58333
@@ -966,7 +966,7 @@
       "developer": "Climate Impact Partners Limited",
       "methodology": "AMS-III.AR. Substituting fossil fuel based lighting with LED/CFL lighting systems",
       "state": "Uttar Pradesh",
-      "district": "Lucknow",
+      "district": null,
       "lat": 26.847,
       "lon": 80.947
     },
@@ -988,7 +988,7 @@
       "developer": "GODAWARI GREEN ENERGY PRIVATE LIMITED",
       "methodology": "ACM0002 Grid-connected electricity generation from renewable sources",
       "state": "Rajasthan",
-      "district": "Nagaur",
+      "district": null,
       "lat": 27.023,
       "lon": 74.217
     },
@@ -1869,8 +1869,8 @@
       "methodology": "ACM0002 Grid-connected electricity generation from renewable sources",
       "state": "Karnataka",
       "district": null,
-      "lat": 13.376,
-      "lon": 74.42
+      "lat": null,
+      "lon": null
     },
     {
       "id": "GS5673",
@@ -1944,8 +1944,8 @@
       "registry": "GOLD",
       "developer": "EKI Energy Services Limited",
       "methodology": "ACM0002 Grid-connected electricity generation from renewable sources",
-      "state": "Uttar Pradesh",
-      "district": "Saharanpur",
+      "state": "Uttarakhand",
+      "district": null,
       "lat": 29.75311,
       "lon": 77.82188
     },
@@ -2098,8 +2098,8 @@
       "registry": "GOLD",
       "developer": "MyPlanet",
       "methodology": "Other",
-      "state": null,
-      "district": "Jabalpur",
+      "state": "Madhya Pradesh",
+      "district": null,
       "lat": 22.973,
       "lon": 78.656
     },
@@ -2164,7 +2164,7 @@
       "registry": "GOLD",
       "developer": "MyPlanet",
       "methodology": null,
-      "state": null,
+      "state": "Telangana",
       "district": "Adilabad",
       "lat": 19.37,
       "lon": 78.3
@@ -2220,7 +2220,7 @@
       "developer": "Godawari Green Energy Limited",
       "methodology": "Other",
       "state": "Rajasthan",
-      "district": "Nagaur",
+      "district": null,
       "lat": 27.023,
       "lon": 74.21
     },
@@ -2285,7 +2285,7 @@
       "registry": "GOLD",
       "developer": "Value Network Ventures Pte. Ltd.",
       "methodology": "AMS-I.B. Mechanical energy for the user with or without electrical energy",
-      "state": null,
+      "state": "Gujarat",
       "district": "Kutch",
       "lat": 24.08517,
       "lon": 70.636
@@ -2439,10 +2439,10 @@
       "registry": "GOLD",
       "developer": "Infinite Environmental Solutions Limited",
       "methodology": "ACM0002 Grid-connected electricity generation from renewable sources",
-      "state": "Maharashtra",
-      "district": "Wardha",
-      "lat": 20.59,
-      "lon": 78.96
+      "state": null,
+      "district": null,
+      "lat": null,
+      "lon": null
     },
     {
       "id": "GS7138",
@@ -2450,8 +2450,8 @@
       "registry": "GOLD",
       "developer": "Infinite Environmental Solutions Limited",
       "methodology": "ACM0002 Grid-connected electricity generation from renewable sources",
-      "state": null,
-      "district": "Kurnool",
+      "state": "Madhya Pradesh",
+      "district": "Shivpuri",
       "lat": 25.65,
       "lon": 78.16
     },
@@ -3055,7 +3055,7 @@
       "registry": "GOLD",
       "developer": "Orange Renewable Power Pvt Ltd",
       "methodology": "ACM0002 Grid-connected electricity generation from renewable sources",
-      "state": null,
+      "state": "Madhya Pradesh",
       "district": "Ratlam",
       "lat": 23.53364,
       "lon": 75.10461
@@ -3176,7 +3176,7 @@
       "registry": "GOLD",
       "developer": "EKI Energy Services Limited",
       "methodology": "AMS-I.D. Grid connected renewable electricity generation",
-      "state": null,
+      "state": "Maharashtra",
       "district": "Sangli",
       "lat": 17.06378,
       "lon": 74.75553
@@ -3517,7 +3517,7 @@
       "registry": "GOLD",
       "developer": "CLEAN SOLAR POWER (JODHPUR) PRIVATE LIMITED",
       "methodology": null,
-      "state": null,
+      "state": "Rajasthan",
       "district": "Jodhpur",
       "lat": 26.85635,
       "lon": 72.95015
@@ -4012,7 +4012,7 @@
       "registry": "GOLD",
       "developer": "EKI Energy Services Limited",
       "methodology": null,
-      "state": null,
+      "state": "Chhattisgarh",
       "district": "Raipur",
       "lat": 21.00776,
       "lon": 82.24835
@@ -5002,7 +5002,7 @@
       "registry": "GOLD",
       "developer": "Infosys",
       "methodology": "GS TPDDTEC Reduced emissions from cooking and heating – technologies and practices to displace decentralized thermal energy consumption",
-      "state": null,
+      "state": "Rajasthan",
       "district": "Udaipur",
       "lat": 24.62939,
       "lon": 74.0829
@@ -5640,7 +5640,7 @@
       "registry": "GOLD",
       "developer": "KRC INFRASTRUCTURE AND PROJECTS PRIVATE LIMITED",
       "methodology": "AMS-II.E. Energy efficiency and fuel switching measures for buildings",
-      "state": null,
+      "state": "Maharashtra",
       "district": "Pune",
       "lat": 18.53785,
       "lon": 74.25362
@@ -6245,7 +6245,7 @@
       "registry": "GOLD",
       "developer": "Infosys",
       "methodology": null,
-      "state": null,
+      "state": "Rajasthan",
       "district": "Udaipur",
       "lat": 24.49279,
       "lon": 74.06105
@@ -6817,7 +6817,7 @@
       "registry": "GOLD",
       "developer": "HOMEBIOGAS LTD",
       "methodology": null,
-      "state": null,
+      "state": "Maharashtra",
       "district": "Satara",
       "lat": 17.63887,
       "lon": 74.13858
@@ -8007,8 +8007,8 @@
       "methodology": "Enhanced Weathering in Agriculture",
       "state": "West Bengal",
       "district": "Darjeeling",
-      "lat": 26.8325,
-      "lon": 88.3098
+      "lat": null,
+      "lon": null
     },
     {
       "id": "ISOprj_1JF8BBG921S010M4",
@@ -8040,8 +8040,8 @@
       "methodology": "Biochar Production and Storage",
       "state": "Maharashtra",
       "district": null,
-      "lat": 18.82006,
-      "lon": 75.42288
+      "lat": null,
+      "lon": null
     },
     {
       "id": "ISOprj_1JYCV03BW1S0RTE5",
@@ -8051,8 +8051,8 @@
       "methodology": "Enhanced Weathering in Agriculture",
       "state": "West Bengal",
       "district": "Darjeeling",
-      "lat": 26.8325,
-      "lon": 88.3098
+      "lat": null,
+      "lon": null
     },
     {
       "id": "ISOprj_1JYGSV7SE1S03PH9",
@@ -8062,8 +8062,8 @@
       "methodology": "Biochar Production and Storage",
       "state": "Maharashtra",
       "district": "Nagpur",
-      "lat": 21.14935,
-      "lon": 79.01815
+      "lat": null,
+      "lon": null
     },
     {
       "id": "ISOprj_1JZJY8NY61S0RH07",
@@ -8073,8 +8073,8 @@
       "methodology": "Enhanced Weathering in Agriculture",
       "state": "West Bengal",
       "district": "Darjeeling",
-      "lat": 26.8325,
-      "lon": 88.3098
+      "lat": null,
+      "lon": null
     },
     {
       "id": "ISOprj_1K3VWSDS61S0QKV7",
@@ -8084,8 +8084,8 @@
       "methodology": "Biochar Production and Storage",
       "state": "Rajasthan",
       "district": null,
-      "lat": 26.63091,
-      "lon": 73.82524
+      "lat": null,
+      "lon": null
     },
     {
       "id": "ISOprj_1K4PWG5T01S0PWMF",
@@ -8095,8 +8095,8 @@
       "methodology": "Biochar Production and Storage",
       "state": "Uttarakhand",
       "district": null,
-      "lat": 30.09251,
-      "lon": 79.32248
+      "lat": null,
+      "lon": null
     },
     {
       "id": "ISOprj_1K56VP7FE1S0QDSH",
@@ -8106,8 +8106,8 @@
       "methodology": "Biochar Production and Storage",
       "state": "Meghalaya",
       "district": null,
-      "lat": 25.57358,
-      "lon": 91.26474
+      "lat": null,
+      "lon": null
     },
     {
       "id": "ISOprj_1KC8T0EGS1S0H36R",
@@ -8117,8 +8117,8 @@
       "methodology": "Biochar Production and Storage",
       "state": "Maharashtra",
       "district": null,
-      "lat": 18.82006,
-      "lon": 75.42288
+      "lat": null,
+      "lon": null
     },
     {
       "id": "ISOprj_1KCEM5PTM1S0MK7X",
@@ -8128,8 +8128,8 @@
       "methodology": "Biochar Production and Storage",
       "state": "Maharashtra",
       "district": null,
-      "lat": 18.82006,
-      "lon": 75.42288
+      "lat": null,
+      "lon": null
     },
     {
       "id": "ISOprj_1KCNW12WM1S0AY3D",
@@ -8139,8 +8139,8 @@
       "methodology": "Biochar Production and Storage",
       "state": "Gujarat",
       "district": "Kheda",
-      "lat": 22.74294,
-      "lon": 72.89456
+      "lat": null,
+      "lon": null
     },
     {
       "id": "ISOprj_1KHT9B45F1S0HY3H",
@@ -8150,8 +8150,8 @@
       "methodology": "Biochar Production and Storage",
       "state": "Maharashtra",
       "district": "Nagpur",
-      "lat": 21.14935,
-      "lon": 79.01815
+      "lat": null,
+      "lon": null
     },
     {
       "id": "ISOprj_1KMMPMZJV1S0H2YW",
@@ -9590,7 +9590,7 @@
       "developer": "Rain Calcining Limited",
       "methodology": "ACM0012 Waste energy recovery",
       "state": "Andhra Pradesh",
-      "district": "Visakhapatnam",
+      "district": null,
       "lat": 17.7,
       "lon": 83.33333
     },
@@ -9864,7 +9864,7 @@
       "registry": "VCS",
       "developer": "ACC Limited",
       "methodology": "AMS-I.D. Grid connected renewable electricity generation",
-      "state": null,
+      "state": "Tamil Nadu",
       "district": null,
       "lat": 8.13333,
       "lon": 77.15
@@ -10482,8 +10482,8 @@
       "methodology": "AMS-III.M. Reduction in consumption of electricity by recovering soda from paper manufacturing process",
       "state": null,
       "district": null,
-      "lat": 30.47833,
-      "lon": 71.5225
+      "lat": null,
+      "lon": null
     },
     {
       "id": "VCS615",
@@ -10877,9 +10877,9 @@
       "developer": "Prakash Industries Limited",
       "methodology": "AR-ACM0002 Afforestation or reforestation of degraded land without displacement of pre-project activities",
       "state": "Chhattisgarh",
-      "district": "Durg",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 21.54392,
+      "lon": 81.25426
     },
     {
       "id": "VCS690",
@@ -10889,8 +10889,8 @@
       "methodology": "AMS-II.J. Demand-side activities for efficient lighting technologies",
       "state": null,
       "district": null,
-      "lat": 8.683,
-      "lon": 80.65
+      "lat": null,
+      "lon": null
     },
     {
       "id": "VCS691",
@@ -11636,9 +11636,9 @@
       "developer": "Sun Plant Agro Limited",
       "methodology": "AR-AMS0005 Simplified baseline and monitoring methodology for small-scale afforestation and reforestation project activities under the clean development mechanism implemented on lands having low inherent potential to support living biomass",
       "state": "Bihar",
-      "district": "Purnea",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 26.2115,
+      "lon": 87.22913
     },
     {
       "id": "VCS923",
@@ -11811,8 +11811,8 @@
       "registry": "VCS",
       "developer": "Clean Air Action Corporation (PP)",
       "methodology": "AR-AMS0001 Simplified baseline and monitoring methodologies for small-scale A/R CDM project activities implemented on grasslands or croplands with limited displacement of pre-project activities",
-      "state": "Andhra Pradesh",
-      "district": "Chittoor",
+      "state": "Tamil Nadu",
+      "district": null,
       "lat": 13.13977,
       "lon": 79.36191
     },
@@ -11834,7 +11834,7 @@
       "developer": "Indian Farm Forestry Development Co-operative Limited",
       "methodology": "AR-AMS0005 Simplified baseline and monitoring methodology for small-scale afforestation and reforestation project activities under the clean development mechanism implemented on lands having low inherent potential to support living biomass",
       "state": "Uttar Pradesh",
-      "district": "Sultanpur",
+      "district": null,
       "lat": 26.49741,
       "lon": 81.74648
     },
@@ -13352,7 +13352,7 @@
       "developer": "NHPC Ltd (PP)",
       "methodology": "ACM0002 Grid-connected electricity generation from renewable sources",
       "state": "Jammu and Kashmir",
-      "district": "Data Not Available",
+      "district": null,
       "lat": 34.14418,
       "lon": 74.18574
     },
@@ -13858,9 +13858,9 @@
       "developer": "Multiple Project Proponents",
       "methodology": "AMS-I.D. Grid connected renewable electricity generation",
       "state": "Rajasthan",
-      "district": "Jaisalmer",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 26.8075,
+      "lon": 72.00583
     },
     {
       "id": "VCS1578",
@@ -13880,9 +13880,9 @@
       "developer": "LNB Renewable Energy Private Limited",
       "methodology": "AMS-I.D. Grid connected renewable electricity generation",
       "state": "Rajasthan",
-      "district": "Jaisalmer",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 26.51738,
+      "lon": 71.45006
     },
     {
       "id": "VCS1580",
@@ -13902,9 +13902,9 @@
       "developer": "Hero Future Energies Private Limited (PP)",
       "methodology": "ACM0002 Grid-connected electricity generation from renewable sources",
       "state": "Rajasthan",
-      "district": "Barmer",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 26.26035,
+      "lon": 71.24491
     },
     {
       "id": "VCS1583",
@@ -14353,7 +14353,7 @@
       "developer": "NTPC GREEN ENERGY LIMITED (PP)",
       "methodology": "ACM0002 Grid-connected electricity generation from renewable sources",
       "state": "Andhra Pradesh",
-      "district": "Guntur",
+      "district": null,
       "lat": 15.91139,
       "lon": 79.73889
     },
@@ -14364,7 +14364,7 @@
       "developer": "Green Infra Wind Power Generation Limited",
       "methodology": "ACM0002 Grid-connected electricity generation from renewable sources",
       "state": "Karnataka",
-      "district": "Dharwad",
+      "district": null,
       "lat": 15.31639,
       "lon": 75.71278
     },
@@ -14551,7 +14551,7 @@
       "developer": "Adani Green Energy Limited (PP)",
       "methodology": "ACM0002 Grid-connected electricity generation from renewable sources",
       "state": "Chhattisgarh",
-      "district": "Raipur",
+      "district": null,
       "lat": 21.2787,
       "lon": 81.8661
     },
@@ -14727,7 +14727,7 @@
       "developer": "ReNew Solar Power Private Limited",
       "methodology": "ACM0002 Grid-connected electricity generation from renewable sources",
       "state": "Telangana",
-      "district": "Medak",
+      "district": null,
       "lat": 18.1124,
       "lon": 79.0193
     },
@@ -14936,7 +14936,7 @@
       "developer": "Hero Future Energies Private Limited (PP)",
       "methodology": "ACM0002 Grid-connected electricity generation from renewable sources",
       "state": "Karnataka",
-      "district": "Dharwad",
+      "district": null,
       "lat": 15.3173,
       "lon": 75.7139
     },
@@ -15056,10 +15056,10 @@
       "registry": "VCS",
       "developer": "Multiple Project Proponents",
       "methodology": "ACM0002 Grid-connected electricity generation from renewable sources",
-      "state": "Karnataka",
-      "district": "Raichur",
-      "lat": null,
-      "lon": null
+      "state": "Andhra Pradesh",
+      "district": "Ananthapur",
+      "lat": 14.4675,
+      "lon": 77.2481
     },
     {
       "id": "VCS1986",
@@ -15079,7 +15079,7 @@
       "developer": "Multiple Project Proponents",
       "methodology": "ACM0002 Grid-connected electricity generation from renewable sources",
       "state": "Karnataka",
-      "district": "Bijapur / Vijayapura",
+      "district": null,
       "lat": null,
       "lon": null
     },
@@ -15090,9 +15090,9 @@
       "developer": "Hindustan Zinc Limited (PP)",
       "methodology": "AMS-III.Q. Waste energy recovery",
       "state": "Rajasthan",
-      "district": "Udaipur",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 24.9613,
+      "lon": 74.1197
     },
     {
       "id": "VCS1992",
@@ -15112,9 +15112,9 @@
       "developer": "Multiple Project Proponents",
       "methodology": "ACM0002 Grid-connected electricity generation from renewable sources",
       "state": "Karnataka",
-      "district": "Bijapur / Vijayapura",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 15.9218,
+      "lon": 76.1581
     },
     {
       "id": "VCS2009",
@@ -15189,7 +15189,7 @@
       "developer": "Rishabh Renergy Private Limited",
       "methodology": "AMS-I.D. Grid connected renewable electricity generation",
       "state": "Karnataka",
-      "district": "Chitradurga",
+      "district": null,
       "lat": null,
       "lon": null
     },
@@ -15507,7 +15507,7 @@
       "registry": "VCS",
       "developer": "Ratedi Wind Power Private Limited",
       "methodology": "ACM0002 Grid-connected electricity generation from renewable sources",
-      "state": null,
+      "state": "Gujarat",
       "district": null,
       "lat": 22.80055,
       "lon": 70.17842
@@ -15595,10 +15595,10 @@
       "registry": "VCS",
       "developer": "Enen Green Services Private Limited (PP)",
       "methodology": "VMR0006 Energy Efficiency and Fuel Switch Measures in Thermal Applications",
-      "state": "Maharashtra",
-      "district": "Wardha",
-      "lat": 20.593,
-      "lon": 78.9629
+      "state": null,
+      "district": null,
+      "lat": null,
+      "lon": null
     },
     {
       "id": "VCS2346",
@@ -15641,8 +15641,8 @@
       "methodology": "AMS-II.G. Energy efficiency measures in thermal applications of non-renewable biomass",
       "state": null,
       "district": null,
-      "lat": 17.51,
-      "lon": 72.51
+      "lat": null,
+      "lon": null
     },
     {
       "id": "VCS2417",
@@ -15784,8 +15784,8 @@
       "methodology": "AMS-II.G. Energy efficiency measures in thermal applications of non-renewable biomass",
       "state": null,
       "district": null,
-      "lat": 15.0,
-      "lon": 73.0
+      "lat": null,
+      "lon": null
     },
     {
       "id": "VCS2437",
@@ -15905,8 +15905,8 @@
       "methodology": "AMS-II.G. Energy efficiency measures in thermal applications of non-renewable biomass",
       "state": null,
       "district": null,
-      "lat": 15.37,
-      "lon": 73.19
+      "lat": null,
+      "lon": null
     },
     {
       "id": "VCS2448",
@@ -15916,8 +15916,8 @@
       "methodology": "AMS-II.G. Energy efficiency measures in thermal applications of non-renewable biomass",
       "state": null,
       "district": null,
-      "lat": 16.3,
-      "lon": 73.0
+      "lat": null,
+      "lon": null
     },
     {
       "id": "VCS2461",
@@ -15926,7 +15926,7 @@
       "developer": "Convergence Energy Services Limited (PP)",
       "methodology": "VM0038 Methodology for Electric Vehicle Charging Systems",
       "state": "Delhi",
-      "district": "New Delhi",
+      "district": null,
       "lat": null,
       "lon": null
     },
@@ -15970,9 +15970,9 @@
       "developer": "Mahogani Vishwa Agro Pvt Ltd",
       "methodology": "AR-ACM0003 Afforestation and reforestation of lands except wetlands",
       "state": "Maharashtra",
-      "district": "Pune",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 18.473,
+      "lon": 74.518
     },
     {
       "id": "VCS2515",
@@ -15981,7 +15981,7 @@
       "developer": "EKI Energy Services Limited (PP)",
       "methodology": "VM0017 Adoption of Sustainable Agricultural Land Management",
       "state": "Madhya Pradesh",
-      "district": "Dhar",
+      "district": null,
       "lat": null,
       "lon": null
     },
@@ -16003,9 +16003,9 @@
       "developer": "Multiple Project Proponents",
       "methodology": "VM0017 Adoption of Sustainable Agricultural Land Management",
       "state": "Himachal Pradesh",
-      "district": "Shimla",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 31.25943,
+      "lon": 77.05451
     },
     {
       "id": "VCS2530",
@@ -16013,10 +16013,10 @@
       "registry": "VCS",
       "developer": "Three Wheels United Inc. (PP)",
       "methodology": "AMS-III.C. Emission reductions by electric and hybrid vehicles",
-      "state": "Maharashtra",
-      "district": "Wardha",
-      "lat": 20.5937,
-      "lon": 78.9629
+      "state": null,
+      "district": null,
+      "lat": null,
+      "lon": null
     },
     {
       "id": "VCS2531",
@@ -16035,10 +16035,10 @@
       "registry": "VCS",
       "developer": "SDG 13 Ventures Pte. Ltd. (PP)",
       "methodology": "VMR0006 Energy Efficiency and Fuel Switch Measures in Thermal Applications",
-      "state": "Jammu and Kashmir",
-      "district": "Kargil",
-      "lat": null,
-      "lon": null
+      "state": "Ladakh",
+      "district": null,
+      "lat": 34.46556,
+      "lon": 75.73167
     },
     {
       "id": "VCS2546",
@@ -16058,9 +16058,9 @@
       "developer": "EKI Energy Services Limited (PP)",
       "methodology": "AMS-I.D. Grid connected renewable electricity generation; AMS-I.F. Renewable electricity generation for captive use and mini-grid; AMS-III.D. Methane recovery in animal manure management systems",
       "state": "Bihar",
-      "district": "Muzaffarpur",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 26.0366,
+      "lon": 85.0588
     },
     {
       "id": "VCS2552",
@@ -16090,7 +16090,7 @@
       "registry": "VCS",
       "developer": "EKI Energy Services Limited (PP)",
       "methodology": "AR-ACM0003 Afforestation and reforestation of lands except wetlands; AR-AMS0007 Afforestation and reforestation project activities implemented on lands other than wetlands",
-      "state": null,
+      "state": "Madhya Pradesh",
       "district": null,
       "lat": null,
       "lon": null
@@ -16134,7 +16134,7 @@
       "registry": "VCS",
       "developer": "EKI Energy Services Limited (PP)",
       "methodology": "AMS-III.S. Introduction of low-emission vehicles/technologies to commercial vehicle fleets",
-      "state": null,
+      "state": "Madhya Pradesh",
       "district": null,
       "lat": null,
       "lon": null
@@ -16179,7 +16179,7 @@
       "developer": "Multiple Project Proponents",
       "methodology": "AMS-II.C. Demand-side energy efficiency activities for specific technologies",
       "state": "Madhya Pradesh",
-      "district": "Chhindwara",
+      "district": null,
       "lat": null,
       "lon": null
     },
@@ -16190,9 +16190,9 @@
       "developer": "Brightspark Energy Pvt. Ltd.",
       "methodology": "AMS-II.C. Demand-side energy efficiency activities for specific technologies",
       "state": "Madhya Pradesh",
-      "district": "Chhindwara",
-      "lat": 21.7679,
-      "lon": 78.8718
+      "district": null,
+      "lat": null,
+      "lon": null
     },
     {
       "id": "VCS2663",
@@ -16211,7 +16211,7 @@
       "registry": "VCS",
       "developer": "EKI Energy Services Limited (PP)",
       "methodology": "VMR0006 Energy Efficiency and Fuel Switch Measures in Thermal Applications",
-      "state": null,
+      "state": "Assam",
       "district": null,
       "lat": null,
       "lon": null
@@ -16234,9 +16234,9 @@
       "developer": "Brightspark Energy Pvt. Ltd.",
       "methodology": "AMS-II.C. Demand-side energy efficiency activities for specific technologies",
       "state": "Uttar Pradesh",
-      "district": "Lucknow",
-      "lat": 26.84671,
-      "lon": 80.94616
+      "district": null,
+      "lat": null,
+      "lon": null
     },
     {
       "id": "VCS2701",
@@ -16245,7 +16245,7 @@
       "developer": "Brightspark Energy Pvt. Ltd.",
       "methodology": "AMS-II.C. Demand-side energy efficiency activities for specific technologies",
       "state": "Andhra Pradesh",
-      "district": "Guntur",
+      "district": null,
       "lat": null,
       "lon": null
     },
@@ -16289,7 +16289,7 @@
       "developer": "Green Solutions (PP)",
       "methodology": "AMS-I.E. Switch from non-renewable biomass for thermal applications by the user",
       "state": "Haryana",
-      "district": "Hissar",
+      "district": null,
       "lat": 29.0588,
       "lon": 76.0856
     },
@@ -16300,7 +16300,7 @@
       "developer": "Multiple Project Proponents",
       "methodology": "AMS-I.E. Switch from non-renewable biomass for thermal applications by the user",
       "state": "Madhya Pradesh",
-      "district": "Narsinghpur",
+      "district": null,
       "lat": null,
       "lon": null
     },
@@ -16312,8 +16312,8 @@
       "methodology": "AR-ACM0003 Afforestation and reforestation of lands except wetlands",
       "state": "Gujarat",
       "district": "Mehsana",
-      "lat": null,
-      "lon": null
+      "lat": 23.6434,
+      "lon": 72.6525
     },
     {
       "id": "VCS2757",
@@ -16322,9 +16322,9 @@
       "developer": "Gujarat Forest Department",
       "methodology": "AR-ACM0003 Afforestation and reforestation of lands except wetlands",
       "state": "Gujarat",
-      "district": "Kheda",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 22.5632,
+      "lon": 72.96028
     },
     {
       "id": "VCS2758",
@@ -16345,8 +16345,8 @@
       "methodology": "AR-ACM0003 Afforestation and reforestation of lands except wetlands",
       "state": "Gujarat",
       "district": "Surat",
-      "lat": null,
-      "lon": null
+      "lat": 21.3886,
+      "lon": 73.2272
     },
     {
       "id": "VCS2763",
@@ -16365,7 +16365,7 @@
       "registry": "VCS",
       "developer": "CropZone Agro Forestry Private Limited (PP)",
       "methodology": "AR-ACM0003 Afforestation and reforestation of lands except wetlands",
-      "state": null,
+      "state": "Karnataka",
       "district": null,
       "lat": null,
       "lon": null
@@ -16377,9 +16377,9 @@
       "developer": "Om Organic Cotton Pvt. Ltd.",
       "methodology": "VM0017 Adoption of Sustainable Agricultural Land Management",
       "state": "Himachal Pradesh",
-      "district": "Kullu",
-      "lat": 31.95917,
-      "lon": 77.06472
+      "district": null,
+      "lat": null,
+      "lon": null
     },
     {
       "id": "VCS2868",
@@ -16398,10 +16398,10 @@
       "registry": "VCS",
       "developer": "SDG 13 Ventures Pte. Ltd. (PP)",
       "methodology": "VMR0006 Energy Efficiency and Fuel Switch Measures in Thermal Applications",
-      "state": null,
+      "state": "Gujarat",
       "district": null,
-      "lat": null,
-      "lon": null
+      "lat": 24.66444,
+      "lon": 70.8
     },
     {
       "id": "VCS2889",
@@ -16410,9 +16410,9 @@
       "developer": "Boomitra Inc (PP)",
       "methodology": "VM0042 Methodology for Improved Agricultural Land Management",
       "state": "Andhra Pradesh",
-      "district": "Ananthapur",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 14.6819,
+      "lon": 77.6006
     },
     {
       "id": "VCS2908",
@@ -16421,7 +16421,7 @@
       "developer": "Multiple Project Proponents",
       "methodology": "VMR0006 Energy Efficiency and Fuel Switch Measures in Thermal Applications",
       "state": "Meghalaya",
-      "district": "West Khasi Hills",
+      "district": null,
       "lat": 25.46703,
       "lon": 91.36622
     },
@@ -16454,9 +16454,9 @@
       "developer": "Boomitra Inc (PP)",
       "methodology": "VM0042 Methodology for Improved Agricultural Land Management",
       "state": "Uttar Pradesh",
-      "district": "Hardoi",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 27.3965,
+      "lon": 80.125
     },
     {
       "id": "VCS2939",
@@ -16575,9 +16575,9 @@
       "developer": "Shillong Bamboo",
       "methodology": "AR-ACM0003 Afforestation and reforestation of lands except wetlands",
       "state": "Meghalaya",
-      "district": "West Khasi Hills",
-      "lat": 25.467,
-      "lon": 91.3662
+      "district": null,
+      "lat": null,
+      "lon": null
     },
     {
       "id": "VCS2960",
@@ -16586,9 +16586,9 @@
       "developer": "Multiple Project Proponents",
       "methodology": "VMR0006 Energy Efficiency and Fuel Switch Measures in Thermal Applications",
       "state": "Maharashtra",
-      "district": "Pune",
-      "lat": 18.5204,
-      "lon": 73.8567
+      "district": null,
+      "lat": null,
+      "lon": null
     },
     {
       "id": "VCS2968",
@@ -16619,7 +16619,7 @@
       "developer": "Green Solutions (PP)",
       "methodology": "VMR0006 Energy Efficiency and Fuel Switch Measures in Thermal Applications",
       "state": "Odisha",
-      "district": "Dhenkanal",
+      "district": null,
       "lat": 20.9517,
       "lon": 85.0985
     },
@@ -16630,7 +16630,7 @@
       "developer": "Solika Energy Pvt. Ltd.",
       "methodology": "AMS-III.D. Methane recovery in animal manure management systems",
       "state": "Telangana",
-      "district": "Medak",
+      "district": null,
       "lat": null,
       "lon": null
     },
@@ -16641,9 +16641,9 @@
       "developer": "SAEL Limited (PP)",
       "methodology": "AMS-I.F. Renewable electricity generation for captive use and mini-grid",
       "state": "Haryana",
-      "district": "Hissar",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 29.152,
+      "lon": 75.7157
     },
     {
       "id": "VCS3007",
@@ -16651,7 +16651,7 @@
       "registry": "VCS",
       "developer": "AGS Carbon Advisory (PP)",
       "methodology": "VMR0006 Energy Efficiency and Fuel Switch Measures in Thermal Applications",
-      "state": null,
+      "state": "Maharashtra",
       "district": null,
       "lat": null,
       "lon": null
@@ -16674,9 +16674,9 @@
       "developer": "VEDA CLIMATE CHANGE SOLUTIONS LTD (PP)",
       "methodology": "VM0017 Adoption of Sustainable Agricultural Land Management",
       "state": "Chhattisgarh",
-      "district": "Bastar",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 18.80785,
+      "lon": 81.52377
     },
     {
       "id": "VCS3030",
@@ -16685,9 +16685,9 @@
       "developer": "Multiple Project Proponents",
       "methodology": "VMR0006 Energy Efficiency and Fuel Switch Measures in Thermal Applications",
       "state": "Madhya Pradesh",
-      "district": "Dhar",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 22.0792,
+      "lon": 74.9595
     },
     {
       "id": "VCS3031",
@@ -16706,10 +16706,10 @@
       "registry": "VCS",
       "developer": "EKI Energy Services Limited (PP)",
       "methodology": "VMR0006 Energy Efficiency and Fuel Switch Measures in Thermal Applications",
-      "state": "Maharashtra",
-      "district": "Wardha",
-      "lat": 20.5937,
-      "lon": 78.9629
+      "state": null,
+      "district": null,
+      "lat": null,
+      "lon": null
     },
     {
       "id": "VCS3033",
@@ -16717,10 +16717,10 @@
       "registry": "VCS",
       "developer": "EKI Energy Services Limited (PP)",
       "methodology": "VMR0006 Energy Efficiency and Fuel Switch Measures in Thermal Applications",
-      "state": "Maharashtra",
-      "district": "Wardha",
-      "lat": 20.5937,
-      "lon": 78.9629
+      "state": null,
+      "district": null,
+      "lat": null,
+      "lon": null
     },
     {
       "id": "VCS3034",
@@ -16728,10 +16728,10 @@
       "registry": "VCS",
       "developer": "EKI Energy Services Limited (PP)",
       "methodology": "VMR0006 Energy Efficiency and Fuel Switch Measures in Thermal Applications",
-      "state": "Maharashtra",
-      "district": "Wardha",
-      "lat": 20.5937,
-      "lon": 78.9629
+      "state": null,
+      "district": null,
+      "lat": null,
+      "lon": null
     },
     {
       "id": "VCS3035",
@@ -16783,10 +16783,10 @@
       "registry": "VCS",
       "developer": "EKI Energy Services Limited (PP)",
       "methodology": "VMR0006 Energy Efficiency and Fuel Switch Measures in Thermal Applications",
-      "state": "Maharashtra",
-      "district": "Wardha",
-      "lat": 20.5937,
-      "lon": 78.9629
+      "state": null,
+      "district": null,
+      "lat": null,
+      "lon": null
     },
     {
       "id": "VCS3053",
@@ -16795,7 +16795,7 @@
       "developer": "Greneity Infocom Service Pvt Ltd (PP)",
       "methodology": "VM0042 Methodology for Improved Agricultural Land Management",
       "state": "Punjab",
-      "district": "Jalandhar",
+      "district": null,
       "lat": null,
       "lon": null
     },
@@ -16806,7 +16806,7 @@
       "developer": "Greneity Infocom Service Pvt Ltd (PP)",
       "methodology": "VM0026 Methodology for Sustainable Grassland Management (SGM)",
       "state": "Gujarat",
-      "district": "Surendranagar",
+      "district": null,
       "lat": 22.2587,
       "lon": 71.1924
     },
@@ -16817,9 +16817,9 @@
       "developer": "AGS Carbon Advisory (PP)",
       "methodology": "AMS-II.C. Demand-side energy efficiency activities for specific technologies",
       "state": "Gujarat",
-      "district": "Ahmedabad",
-      "lat": 22.30943,
-      "lon": 72.13623
+      "district": null,
+      "lat": null,
+      "lon": null
     },
     {
       "id": "VCS3065",
@@ -16838,7 +16838,7 @@
       "registry": "VCS",
       "developer": "Amiha Agro Private Limited",
       "methodology": "VM0017 Adoption of Sustainable Agricultural Land Management",
-      "state": null,
+      "state": "Maharashtra",
       "district": null,
       "lat": null,
       "lon": null
@@ -16905,9 +16905,9 @@
       "developer": "Multiple Project Proponents",
       "methodology": "VM0017 Adoption of Sustainable Agricultural Land Management",
       "state": "Karnataka",
-      "district": "Chitradurga",
-      "lat": 14.7052,
-      "lon": 76.1664
+      "district": null,
+      "lat": null,
+      "lon": null
     },
     {
       "id": "VCS3151",
@@ -16915,10 +16915,10 @@
       "registry": "VCS",
       "developer": "SDG 13 Ventures Pte. Ltd. (PP)",
       "methodology": "VMR0006 Energy Efficiency and Fuel Switch Measures in Thermal Applications",
-      "state": "Madhya Pradesh",
-      "district": "Jhabua",
-      "lat": null,
-      "lon": null
+      "state": "Maharashtra",
+      "district": null,
+      "lat": 22.02333,
+      "lon": 74.39972
     },
     {
       "id": "VCS3154",
@@ -16938,9 +16938,9 @@
       "developer": "Value Network Ventures Advisory Services Pvt. Ltd.",
       "methodology": "AMS-III.AU. Methane emission reduction by adjusted water management practice in rice cultivation",
       "state": "Madhya Pradesh",
-      "district": "Vidisha",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 23.47332,
+      "lon": 77.948
     },
     {
       "id": "VCS3157",
@@ -16960,7 +16960,7 @@
       "developer": "Greneity Infocom Service Pvt Ltd (PP)",
       "methodology": "VMR0006 Energy Efficiency and Fuel Switch Measures in Thermal Applications",
       "state": "Uttar Pradesh",
-      "district": "Lucknow",
+      "district": null,
       "lat": null,
       "lon": null
     },
@@ -16971,7 +16971,7 @@
       "developer": "Greneity Infocom Service Pvt Ltd (PP)",
       "methodology": "VMR0006 Energy Efficiency and Fuel Switch Measures in Thermal Applications",
       "state": "Bihar",
-      "district": "Patna",
+      "district": null,
       "lat": 25.09607,
       "lon": 85.31312
     },
@@ -16982,7 +16982,7 @@
       "developer": "Greneity Infocom Service Pvt Ltd (PP)",
       "methodology": "VMR0006 Energy Efficiency and Fuel Switch Measures in Thermal Applications",
       "state": "Jharkhand",
-      "district": "Hazaribagh",
+      "district": null,
       "lat": null,
       "lon": null
     },
@@ -16993,7 +16993,7 @@
       "developer": "Greneity Infocom Service Pvt Ltd (PP)",
       "methodology": "AMS-I.E. Switch from non-renewable biomass for thermal applications by the user",
       "state": "Telangana",
-      "district": "Medak",
+      "district": null,
       "lat": 18.1124,
       "lon": 79.0193
     },
@@ -17026,9 +17026,9 @@
       "developer": "Ujjain Smart City Limited",
       "methodology": "AR-ACM0003 Afforestation and reforestation of lands except wetlands",
       "state": "Madhya Pradesh",
-      "district": "Ujjain",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 23.1765,
+      "lon": 75.7885
     },
     {
       "id": "VCS3174",
@@ -17081,7 +17081,7 @@
       "developer": "Core CarbonX Solutions Private Limited (PP)",
       "methodology": "VMR0006 Energy Efficiency and Fuel Switch Measures in Thermal Applications",
       "state": "Odisha",
-      "district": "Dhenkanal",
+      "district": null,
       "lat": null,
       "lon": null
     },
@@ -17092,7 +17092,7 @@
       "developer": "Core CarbonX Solutions Private Limited (PP)",
       "methodology": "VM0051 Improved Management in Rice Production Systems",
       "state": "Telangana",
-      "district": "Nalgonda",
+      "district": null,
       "lat": 17.14391,
       "lon": 79.62392
     },
@@ -17103,7 +17103,7 @@
       "developer": "Greneity Infocom Service Pvt Ltd (PP)",
       "methodology": "AMS-I.E. Switch from non-renewable biomass for thermal applications by the user",
       "state": "Kerala",
-      "district": "Palakkad",
+      "district": null,
       "lat": null,
       "lon": null
     },
@@ -17114,9 +17114,9 @@
       "developer": "CropZone Agro Forestry Private Limited (PP)",
       "methodology": "AR-ACM0003 Afforestation and reforestation of lands except wetlands",
       "state": "Andhra Pradesh",
-      "district": "Visakhapatnam",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 17.6868,
+      "lon": 83.2185
     },
     {
       "id": "VCS3249",
@@ -17124,7 +17124,7 @@
       "registry": "VCS",
       "developer": "EKI Energy Services Limited (PP)",
       "methodology": "VMR0006 Energy Efficiency and Fuel Switch Measures in Thermal Applications",
-      "state": null,
+      "state": "Assam",
       "district": null,
       "lat": null,
       "lon": null
@@ -17135,7 +17135,7 @@
       "registry": "VCS",
       "developer": "EKI Energy Services Limited (PP)",
       "methodology": "VMR0006 Energy Efficiency and Fuel Switch Measures in Thermal Applications",
-      "state": null,
+      "state": "Assam",
       "district": null,
       "lat": null,
       "lon": null
@@ -17146,7 +17146,7 @@
       "registry": "VCS",
       "developer": "EKI Energy Services Limited (PP)",
       "methodology": "VMR0006 Energy Efficiency and Fuel Switch Measures in Thermal Applications",
-      "state": null,
+      "state": "Assam",
       "district": null,
       "lat": null,
       "lon": null
@@ -17157,7 +17157,7 @@
       "registry": "VCS",
       "developer": "EKI Energy Services Limited (PP)",
       "methodology": "VMR0006 Energy Efficiency and Fuel Switch Measures in Thermal Applications",
-      "state": null,
+      "state": "Assam",
       "district": null,
       "lat": null,
       "lon": null
@@ -17168,7 +17168,7 @@
       "registry": "VCS",
       "developer": "EKI Energy Services Limited (PP)",
       "methodology": "VMR0006 Energy Efficiency and Fuel Switch Measures in Thermal Applications",
-      "state": null,
+      "state": "Assam",
       "district": null,
       "lat": null,
       "lon": null
@@ -17179,7 +17179,7 @@
       "registry": "VCS",
       "developer": "EKI Energy Services Limited (PP)",
       "methodology": "VMR0006 Energy Efficiency and Fuel Switch Measures in Thermal Applications",
-      "state": null,
+      "state": "Assam",
       "district": null,
       "lat": null,
       "lon": null
@@ -17190,7 +17190,7 @@
       "registry": "VCS",
       "developer": "EKI Energy Services Limited (PP)",
       "methodology": "VMR0006 Energy Efficiency and Fuel Switch Measures in Thermal Applications",
-      "state": null,
+      "state": "Assam",
       "district": null,
       "lat": null,
       "lon": null
@@ -17201,7 +17201,7 @@
       "registry": "VCS",
       "developer": "EKI Energy Services Limited (PP)",
       "methodology": "VMR0006 Energy Efficiency and Fuel Switch Measures in Thermal Applications",
-      "state": null,
+      "state": "Assam",
       "district": null,
       "lat": null,
       "lon": null
@@ -17212,7 +17212,7 @@
       "registry": "VCS",
       "developer": "EKI Energy Services Limited (PP)",
       "methodology": "VMR0006 Energy Efficiency and Fuel Switch Measures in Thermal Applications",
-      "state": null,
+      "state": "Assam",
       "district": null,
       "lat": null,
       "lon": null
@@ -17223,7 +17223,7 @@
       "registry": "VCS",
       "developer": "EKI Energy Services Limited (PP)",
       "methodology": "VMR0006 Energy Efficiency and Fuel Switch Measures in Thermal Applications",
-      "state": null,
+      "state": "Assam",
       "district": null,
       "lat": null,
       "lon": null
@@ -17234,7 +17234,7 @@
       "registry": "VCS",
       "developer": "EKI Energy Services Limited (PP)",
       "methodology": "VMR0006 Energy Efficiency and Fuel Switch Measures in Thermal Applications",
-      "state": null,
+      "state": "Assam",
       "district": null,
       "lat": null,
       "lon": null
@@ -17245,7 +17245,7 @@
       "registry": "VCS",
       "developer": "EKI Energy Services Limited (PP)",
       "methodology": "VMR0006 Energy Efficiency and Fuel Switch Measures in Thermal Applications",
-      "state": null,
+      "state": "Assam",
       "district": null,
       "lat": null,
       "lon": null
@@ -17256,7 +17256,7 @@
       "registry": "VCS",
       "developer": "EKI Energy Services Limited (PP)",
       "methodology": "VMR0006 Energy Efficiency and Fuel Switch Measures in Thermal Applications",
-      "state": null,
+      "state": "Assam",
       "district": null,
       "lat": null,
       "lon": null
@@ -17267,7 +17267,7 @@
       "registry": "VCS",
       "developer": "EKI Energy Services Limited (PP)",
       "methodology": "VMR0006 Energy Efficiency and Fuel Switch Measures in Thermal Applications",
-      "state": null,
+      "state": "Assam",
       "district": null,
       "lat": null,
       "lon": null
@@ -17278,7 +17278,7 @@
       "registry": "VCS",
       "developer": "EKI Energy Services Limited (PP)",
       "methodology": "VMR0006 Energy Efficiency and Fuel Switch Measures in Thermal Applications",
-      "state": null,
+      "state": "Assam",
       "district": null,
       "lat": null,
       "lon": null
@@ -17289,7 +17289,7 @@
       "registry": "VCS",
       "developer": "EKI Energy Services Limited (PP)",
       "methodology": "VMR0006 Energy Efficiency and Fuel Switch Measures in Thermal Applications",
-      "state": null,
+      "state": "Assam",
       "district": null,
       "lat": null,
       "lon": null
@@ -17300,7 +17300,7 @@
       "registry": "VCS",
       "developer": "EKI Energy Services Limited (PP)",
       "methodology": "VMR0006 Energy Efficiency and Fuel Switch Measures in Thermal Applications",
-      "state": null,
+      "state": "Assam",
       "district": null,
       "lat": null,
       "lon": null
@@ -17311,7 +17311,7 @@
       "registry": "VCS",
       "developer": "EKI Energy Services Limited (PP)",
       "methodology": "VMR0006 Energy Efficiency and Fuel Switch Measures in Thermal Applications",
-      "state": null,
+      "state": "Assam",
       "district": null,
       "lat": null,
       "lon": null
@@ -17322,7 +17322,7 @@
       "registry": "VCS",
       "developer": "EKI Energy Services Limited (PP)",
       "methodology": "VMR0006 Energy Efficiency and Fuel Switch Measures in Thermal Applications",
-      "state": null,
+      "state": "Assam",
       "district": null,
       "lat": null,
       "lon": null
@@ -17333,7 +17333,7 @@
       "registry": "VCS",
       "developer": "EKI Energy Services Limited (PP)",
       "methodology": "VMR0006 Energy Efficiency and Fuel Switch Measures in Thermal Applications",
-      "state": null,
+      "state": "Assam",
       "district": null,
       "lat": null,
       "lon": null
@@ -17356,9 +17356,9 @@
       "developer": "Himadri Energy International Private Limited (PP)",
       "methodology": "VMR0006 Energy Efficiency and Fuel Switch Measures in Thermal Applications",
       "state": "Rajasthan",
-      "district": "Ganganagar",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 30.1325,
+      "lon": 73.87805
     },
     {
       "id": "VCS3286",
@@ -17433,9 +17433,9 @@
       "developer": "AGS Carbon Advisory (PP)",
       "methodology": "VMR0006 Energy Efficiency and Fuel Switch Measures in Thermal Applications",
       "state": "Rajasthan",
-      "district": "Bikaner",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 27.39128,
+      "lon": 73.43261
     },
     {
       "id": "VCS3335",
@@ -17455,7 +17455,7 @@
       "developer": "KHETI PTE. LTD. (PP)",
       "methodology": "VM0042 Methodology for Improved Agricultural Land Management",
       "state": "Delhi",
-      "district": "South Delhi",
+      "district": null,
       "lat": null,
       "lon": null
     },
@@ -17477,7 +17477,7 @@
       "developer": "Himadri Energy International Private Limited (PP)",
       "methodology": "AMS-III.AF. Avoidance of methane emissions through excavating and composting of partially decayed municipal solid waste (MSW)",
       "state": "Himachal Pradesh",
-      "district": "Kullu",
+      "district": null,
       "lat": null,
       "lon": null
     },
@@ -17488,7 +17488,7 @@
       "developer": "Multiple Project Proponents",
       "methodology": "AR-AM0014 Afforestation and reforestation of degraded mangrove habitats",
       "state": "West Bengal",
-      "district": "Malda",
+      "district": null,
       "lat": 25.05748,
       "lon": 88.28261
     },
@@ -17520,10 +17520,10 @@
       "registry": "VCS",
       "developer": "SDG 13 Ventures Pte. Ltd. (PP)",
       "methodology": "AMS-II.F. Energy efficiency and fuel switching measures for agricultural facilities and activities",
-      "state": "Maharashtra",
-      "district": "Wardha",
-      "lat": 20.59368,
-      "lon": 78.96288
+      "state": null,
+      "district": null,
+      "lat": null,
+      "lon": null
     },
     {
       "id": "VCS3412",
@@ -17542,7 +17542,7 @@
       "registry": "VCS",
       "developer": "AGS Carbon Advisory (PP)",
       "methodology": "VMR0006 Energy Efficiency and Fuel Switch Measures in Thermal Applications",
-      "state": null,
+      "state": "Maharashtra",
       "district": null,
       "lat": null,
       "lon": null
@@ -17554,7 +17554,7 @@
       "developer": "VN Foods & Beverages",
       "methodology": "VM0017 Adoption of Sustainable Agricultural Land Management",
       "state": "Karnataka",
-      "district": "Chitradurga",
+      "district": null,
       "lat": null,
       "lon": null
     },
@@ -17587,9 +17587,9 @@
       "developer": "Core CarbonX Solutions Pvt. Ltd. (PP)",
       "methodology": "AR-ACM0003 Afforestation and reforestation of lands except wetlands",
       "state": "Jharkhand",
-      "district": "Hazaribagh",
-      "lat": 23.75,
-      "lon": 85.5
+      "district": null,
+      "lat": null,
+      "lon": null
     },
     {
       "id": "VCS3477",
@@ -17599,8 +17599,8 @@
       "methodology": "AR-ACM0003 Afforestation and reforestation of lands except wetlands",
       "state": null,
       "district": null,
-      "lat": 21.5,
-      "lon": 89.9
+      "lat": null,
+      "lon": null
     },
     {
       "id": "VCS3478",
@@ -17620,9 +17620,9 @@
       "developer": "Core CarbonX Solutions Pvt. Ltd. (PP)",
       "methodology": "AR-ACM0003 Afforestation and reforestation of lands except wetlands",
       "state": "West Bengal",
-      "district": "Midnapur",
-      "lat": 21.95,
-      "lon": 87.96667
+      "district": null,
+      "lat": null,
+      "lon": null
     },
     {
       "id": "VCS3481",
@@ -17642,7 +17642,7 @@
       "developer": "Envro Queen Private Limited (PP)",
       "methodology": "ACM0022 Alternative waste treatment processes",
       "state": "Madhya Pradesh",
-      "district": "Narsinghpur",
+      "district": null,
       "lat": 22.9734,
       "lon": 78.656
     },
@@ -17653,9 +17653,9 @@
       "developer": "Core CarbonX Solutions Pvt. Ltd. (PP)",
       "methodology": "AR-ACM0003 Afforestation and reforestation of lands except wetlands",
       "state": "Odisha",
-      "district": "Mayurbhanja",
-      "lat": 21.61667,
-      "lon": 86.71667
+      "district": null,
+      "lat": null,
+      "lon": null
     },
     {
       "id": "VCS3491",
@@ -17665,8 +17665,8 @@
       "methodology": "AR-ACM0003 Afforestation and reforestation of lands except wetlands",
       "state": null,
       "district": null,
-      "lat": 8.08333,
-      "lon": 89.9
+      "lat": null,
+      "lon": null
     },
     {
       "id": "VCS3501",
@@ -17687,8 +17687,8 @@
       "methodology": "AR-ACM0003 Afforestation and reforestation of lands except wetlands",
       "state": null,
       "district": null,
-      "lat": 15.8,
-      "lon": 81.83333
+      "lat": null,
+      "lon": null
     },
     {
       "id": "VCS3510",
@@ -17786,8 +17786,8 @@
       "methodology": "AR-ACM0003 Afforestation and reforestation of lands except wetlands",
       "state": "Chhattisgarh",
       "district": "Bilaspur",
-      "lat": null,
-      "lon": null
+      "lat": 22.435,
+      "lon": 81.304
     },
     {
       "id": "VCS3519",
@@ -17940,8 +17940,8 @@
       "methodology": "VM0017 Adoption of Sustainable Agricultural Land Management",
       "state": null,
       "district": null,
-      "lat": 13.21667,
-      "lon": 84.73333
+      "lat": null,
+      "lon": null
     },
     {
       "id": "VCS3537",
@@ -17950,9 +17950,9 @@
       "developer": "Godrej Properties Ltd. (PP)",
       "methodology": "AR-ACM0003 Afforestation and reforestation of lands except wetlands",
       "state": "Gujarat",
-      "district": "Valsad",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 20.25188,
+      "lon": 72.74817
     },
     {
       "id": "VCS3544",
@@ -17994,9 +17994,9 @@
       "developer": "Indian Farm Forestry Development Co-operative Ltd.",
       "methodology": "AR-AMS0007 Afforestation and reforestation project activities implemented on lands other than wetlands",
       "state": "Uttar Pradesh",
-      "district": "Pratapgarh",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 25.91496,
+      "lon": 81.98005
     },
     {
       "id": "VCS3554",
@@ -18006,8 +18006,8 @@
       "methodology": "VM0017 Adoption of Sustainable Agricultural Land Management",
       "state": null,
       "district": null,
-      "lat": 17.8,
-      "lon": 87.48333
+      "lat": null,
+      "lon": null
     },
     {
       "id": "VCS3555",
@@ -18016,9 +18016,9 @@
       "developer": "Greenply Industries Limited (GIL)",
       "methodology": "AR-ACM0003 Afforestation and reforestation of lands except wetlands",
       "state": "Nagaland",
-      "district": "Mon",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 26.85121,
+      "lon": 95.07491
     },
     {
       "id": "VCS3556",
@@ -18037,10 +18037,10 @@
       "registry": "VCS",
       "developer": "Sun Source Energy Private Limited.",
       "methodology": "AMS-I.F. Renewable electricity generation for captive use and mini-grid",
-      "state": "Maharashtra",
-      "district": "Wardha",
-      "lat": 20.5937,
-      "lon": 78.9629
+      "state": null,
+      "district": null,
+      "lat": null,
+      "lon": null
     },
     {
       "id": "VCS3558",
@@ -18050,8 +18050,8 @@
       "methodology": "VM0017 Adoption of Sustainable Agricultural Land Management",
       "state": null,
       "district": null,
-      "lat": 21.5,
-      "lon": 89.9
+      "lat": null,
+      "lon": null
     },
     {
       "id": "VCS3559",
@@ -18059,10 +18059,10 @@
       "registry": "VCS",
       "developer": "Sun Source Energy Private Limited.",
       "methodology": "AMS-I.F. Renewable electricity generation for captive use and mini-grid",
-      "state": "Maharashtra",
-      "district": "Wardha",
-      "lat": 20.5937,
-      "lon": 78.9629
+      "state": null,
+      "district": null,
+      "lat": null,
+      "lon": null
     },
     {
       "id": "VCS3560",
@@ -18093,9 +18093,9 @@
       "developer": "Shivbhadra Agro Private LTD (PP)",
       "methodology": "AR-ACM0003 Afforestation and reforestation of lands except wetlands",
       "state": "Gujarat",
-      "district": "Banaskantha",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 24.62259,
+      "lon": 71.56739
     },
     {
       "id": "VCS3563",
@@ -18104,7 +18104,7 @@
       "developer": "Core CarbonX Solutions Pvt. Ltd. (PP)",
       "methodology": "VM0017 Adoption of Sustainable Agricultural Land Management",
       "state": "Uttarakhand",
-      "district": "Chamoli",
+      "district": null,
       "lat": 30.37778,
       "lon": 79.07222
     },
@@ -18115,9 +18115,9 @@
       "developer": "Core CarbonX Solutions Pvt. Ltd. (PP)",
       "methodology": "VM0017 Adoption of Sustainable Agricultural Land Management",
       "state": "West Bengal",
-      "district": "Midnapur",
-      "lat": 21.95,
-      "lon": 87.96667
+      "district": null,
+      "lat": null,
+      "lon": null
     },
     {
       "id": "VCS3566",
@@ -18148,9 +18148,9 @@
       "developer": "Core CarbonX Solutions Pvt. Ltd. (PP)",
       "methodology": "AR-ACM0003 Afforestation and reforestation of lands except wetlands",
       "state": "Odisha",
-      "district": "Mayurbhanja",
-      "lat": 21.61667,
-      "lon": 86.71667
+      "district": null,
+      "lat": null,
+      "lon": null
     },
     {
       "id": "VCS3569",
@@ -18159,7 +18159,7 @@
       "developer": "Parthcrete Green Concrete Solutions LLP",
       "methodology": "AMS-III.Z. Fuel switch, process improvement and energy efficiency in brick manufacture",
       "state": "Maharashtra",
-      "district": "Aurangabad",
+      "district": null,
       "lat": 19.7515,
       "lon": 75.7139
     },
@@ -18181,7 +18181,7 @@
       "developer": "Earth Carbon Foundation.",
       "methodology": "AMS-I.E. Switch from non-renewable biomass for thermal applications by the user",
       "state": "Andhra Pradesh",
-      "district": "Guntur",
+      "district": null,
       "lat": 15.9129,
       "lon": 79.74
     },
@@ -18203,7 +18203,7 @@
       "developer": "Earth Carbon Foundation.",
       "methodology": "ACM0002 Grid-connected electricity generation from renewable sources",
       "state": "Gujarat",
-      "district": "Surendranagar",
+      "district": null,
       "lat": 22.2587,
       "lon": 71.1924
     },
@@ -18346,7 +18346,7 @@
       "developer": "Value Network Ventures Advisory Services Pvt. Ltd.",
       "methodology": "AMS-III.AU. Methane emission reduction by adjusted water management practice in rice cultivation",
       "state": "Maharashtra",
-      "district": "Chandrapur",
+      "district": null,
       "lat": 20.18487,
       "lon": 79.99479
     },
@@ -18357,7 +18357,7 @@
       "developer": "Greneity Infocom Service Pvt Ltd (PP)",
       "methodology": "VM0042 Methodology for Improved Agricultural Land Management",
       "state": "Gujarat",
-      "district": "Ahmedabad",
+      "district": null,
       "lat": null,
       "lon": null
     },
@@ -18368,7 +18368,7 @@
       "developer": "AgriCapita Innotech Private Limited (PP)",
       "methodology": "AMS-III.AU. Methane emission reduction by adjusted water management practice in rice cultivation",
       "state": "Telangana",
-      "district": "Warangal",
+      "district": null,
       "lat": 17.72187,
       "lon": 79.17229
     },
@@ -18379,7 +18379,7 @@
       "developer": "Multiple Project Proponents",
       "methodology": "AMS-I.F. Renewable electricity generation for captive use and mini-grid; AMS-III.C. Emission reductions by electric and hybrid vehicles",
       "state": "Delhi",
-      "district": "West Delhi",
+      "district": null,
       "lat": null,
       "lon": null
     },
@@ -18389,7 +18389,7 @@
       "registry": "VCS",
       "developer": "SB Agri Renewable Private Limited (PP)",
       "methodology": "VMR0006 Energy Efficiency and Fuel Switch Measures in Thermal Applications",
-      "state": null,
+      "state": "Maharashtra",
       "district": null,
       "lat": null,
       "lon": null
@@ -18401,9 +18401,9 @@
       "developer": "Department of Environment, Forest and Climate Change, Government of Uttar Pradesh",
       "methodology": "AR-AMS0007 Afforestation and reforestation project activities implemented on lands other than wetlands",
       "state": "Uttar Pradesh",
-      "district": "Moradabad",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 28.84106,
+      "lon": 78.79532
     },
     {
       "id": "VCS3663",
@@ -18422,10 +18422,10 @@
       "registry": "VCS",
       "developer": "Holocene Ecosolutions Private Limited",
       "methodology": "ACM0010 GHG emission reductions from manure management systems",
-      "state": "Maharashtra",
-      "district": "Wardha",
-      "lat": 20.5937,
-      "lon": 78.9629
+      "state": null,
+      "district": null,
+      "lat": null,
+      "lon": null
     },
     {
       "id": "VCS3673",
@@ -18445,9 +18445,9 @@
       "developer": "Landmark Agri Exports Private Limited",
       "methodology": "AMS-III.AU. Methane emission reduction by adjusted water management practice in rice cultivation; VM0042 Methodology for Improved Agricultural Land Management",
       "state": "Madhya Pradesh",
-      "district": "Hoshangabad",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 22.76278,
+      "lon": 78.51139
     },
     {
       "id": "VCS3680",
@@ -18511,7 +18511,7 @@
       "developer": "VEDA CLIMATE CHANGE SOLUTIONS LTD (PP)",
       "methodology": "AR-ACM0003 Afforestation and reforestation of lands except wetlands",
       "state": "Chhattisgarh",
-      "district": "Bastar",
+      "district": null,
       "lat": null,
       "lon": null
     },
@@ -18532,7 +18532,7 @@
       "registry": "VCS",
       "developer": "Shri Maa Marketing Private Limited (PP)",
       "methodology": "AMS-II.C. Demand-side energy efficiency activities for specific technologies",
-      "state": null,
+      "state": "Madhya Pradesh",
       "district": null,
       "lat": null,
       "lon": null
@@ -18543,7 +18543,7 @@
       "registry": "VCS",
       "developer": "Outreach Projects Pvt. Ltd.",
       "methodology": "VMR0006 Energy Efficiency and Fuel Switch Measures in Thermal Applications",
-      "state": null,
+      "state": "Madhya Pradesh",
       "district": null,
       "lat": null,
       "lon": null
@@ -18554,7 +18554,7 @@
       "registry": "VCS",
       "developer": "Outreach Projects Pvt. Ltd.",
       "methodology": "VMR0006 Energy Efficiency and Fuel Switch Measures in Thermal Applications",
-      "state": null,
+      "state": "Madhya Pradesh",
       "district": null,
       "lat": null,
       "lon": null
@@ -18565,7 +18565,7 @@
       "registry": "VCS",
       "developer": "Outreach Projects Pvt. Ltd.",
       "methodology": "VMR0006 Energy Efficiency and Fuel Switch Measures in Thermal Applications",
-      "state": null,
+      "state": "Madhya Pradesh",
       "district": null,
       "lat": null,
       "lon": null
@@ -18576,7 +18576,7 @@
       "registry": "VCS",
       "developer": "Outreach Projects Pvt. Ltd.",
       "methodology": "VMR0006 Energy Efficiency and Fuel Switch Measures in Thermal Applications",
-      "state": null,
+      "state": "Madhya Pradesh",
       "district": null,
       "lat": null,
       "lon": null
@@ -18587,7 +18587,7 @@
       "registry": "VCS",
       "developer": "Outreach Projects Pvt. Ltd.",
       "methodology": "VMR0006 Energy Efficiency and Fuel Switch Measures in Thermal Applications",
-      "state": null,
+      "state": "Madhya Pradesh",
       "district": null,
       "lat": null,
       "lon": null
@@ -18621,9 +18621,9 @@
       "developer": "Shri Maa Marketing Private Limited (PP)",
       "methodology": "VMR0006 Energy Efficiency and Fuel Switch Measures in Thermal Applications",
       "state": "Chhattisgarh",
-      "district": "Raipur",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 21.2514,
+      "lon": 81.6296
     },
     {
       "id": "VCS3799",
@@ -18642,7 +18642,7 @@
       "registry": "VCS",
       "developer": "EKI Energy Services Limited (PP)",
       "methodology": "AMS-I.F. Renewable electricity generation for captive use and mini-grid",
-      "state": null,
+      "state": "Madhya Pradesh",
       "district": null,
       "lat": null,
       "lon": null
@@ -18654,7 +18654,7 @@
       "developer": "Varaha ClimateAg Private Limited (PP)",
       "methodology": "AMS-III.AU. Methane emission reduction by adjusted water management practice in rice cultivation",
       "state": "Haryana",
-      "district": "Hissar",
+      "district": null,
       "lat": null,
       "lon": null
     },
@@ -18664,7 +18664,7 @@
       "registry": "VCS",
       "developer": "Brightspark Energy Pvt. Ltd.",
       "methodology": "AMS-II.C. Demand-side energy efficiency activities for specific technologies",
-      "state": null,
+      "state": "Karnataka",
       "district": null,
       "lat": null,
       "lon": null
@@ -18675,8 +18675,8 @@
       "registry": "VCS",
       "developer": "Multiple Project Proponents",
       "methodology": "AMS-I.B. Mechanical energy for the user with or without electrical energy",
-      "state": "Maharashtra",
-      "district": "Wardha",
+      "state": null,
+      "district": null,
       "lat": null,
       "lon": null
     },
@@ -18698,7 +18698,7 @@
       "developer": "Multiple Project Proponents",
       "methodology": "VMR0006 Energy Efficiency and Fuel Switch Measures in Thermal Applications",
       "state": "Uttar Pradesh",
-      "district": "Lucknow",
+      "district": null,
       "lat": null,
       "lon": null
     },
@@ -18709,9 +18709,9 @@
       "developer": "Brightspark Energy Pvt. Ltd.",
       "methodology": "AMS-II.C. Demand-side energy efficiency activities for specific technologies",
       "state": "Telangana",
-      "district": "Nalgonda",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 17.63333,
+      "lon": 78.8
     },
     {
       "id": "VCS3878",
@@ -18731,7 +18731,7 @@
       "developer": "ADIVASI KHADI EVOM KRISHI PRASHIKSHAN SANSTHAN (PP)",
       "methodology": "AMS-I.E. Switch from non-renewable biomass for thermal applications by the user",
       "state": "Jharkhand",
-      "district": "Hazaribagh",
+      "district": null,
       "lat": 23.6102,
       "lon": 85.2799
     },
@@ -18753,7 +18753,7 @@
       "developer": "C-Quest Capital SG India LED Private Limited (PP)",
       "methodology": "AMS-II.C. Demand-side energy efficiency activities for specific technologies",
       "state": "Tamil Nadu",
-      "district": "Tiruchirapalli / Trichy",
+      "district": null,
       "lat": null,
       "lon": null
     },
@@ -18764,7 +18764,7 @@
       "developer": "C-Quest Capital SG India LED Private Limited (PP)",
       "methodology": "AMS-II.C. Demand-side energy efficiency activities for specific technologies",
       "state": "Rajasthan",
-      "district": "Nagaur",
+      "district": null,
       "lat": null,
       "lon": null
     },
@@ -18775,9 +18775,9 @@
       "developer": "C-Quest Capital SG India LED Private Limited (PP)",
       "methodology": "AMS-II.C. Demand-side energy efficiency activities for specific technologies",
       "state": "Assam",
-      "district": "Nagaon",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 26.23333,
+      "lon": 92.53333
     },
     {
       "id": "VCS3907",
@@ -18786,7 +18786,7 @@
       "developer": "C-Quest Capital SG India LED Private Limited (PP)",
       "methodology": "AMS-II.C. Demand-side energy efficiency activities for specific technologies",
       "state": "Jharkhand",
-      "district": "Hazaribagh",
+      "district": null,
       "lat": null,
       "lon": null
     },
@@ -18796,7 +18796,7 @@
       "registry": "VCS",
       "developer": "Efficient Ecosystem Protection Association (PP)",
       "methodology": "VM0047 Afforestation, Reforestation, and Revegetation",
-      "state": null,
+      "state": "Maharashtra",
       "district": null,
       "lat": null,
       "lon": null
@@ -18830,9 +18830,9 @@
       "developer": "Climanext Private Limited (PP)",
       "methodology": "VMR0006 Energy Efficiency and Fuel Switch Measures in Thermal Applications",
       "state": "Madhya Pradesh",
-      "district": "Vidisha",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 23.87994,
+      "lon": 77.50029
     },
     {
       "id": "VCS3949",
@@ -18874,9 +18874,9 @@
       "developer": "EKI Energy Services Limited (PP)",
       "methodology": "AMS-I.B. Mechanical energy for the user with or without electrical energy",
       "state": "Chhattisgarh",
-      "district": "Raipur",
-      "lat": 21.2787,
-      "lon": 81.8661
+      "district": null,
+      "lat": null,
+      "lon": null
     },
     {
       "id": "VCS4021",
@@ -18907,7 +18907,7 @@
       "developer": "ITC Limited (PP)",
       "methodology": "AR-AMS0007 Afforestation and reforestation project activities implemented on lands other than wetlands",
       "state": "Punjab",
-      "district": "Hoshiarpur",
+      "district": null,
       "lat": null,
       "lon": null
     },
@@ -18918,7 +18918,7 @@
       "developer": "Kosher Climate India Pvt. Ltd.",
       "methodology": "AMS-III.AU. Methane emission reduction by adjusted water management practice in rice cultivation",
       "state": "West Bengal",
-      "district": "Malda",
+      "district": null,
       "lat": null,
       "lon": null
     },
@@ -18929,7 +18929,7 @@
       "developer": "Emergent Ventures India Private Limited",
       "methodology": "AR-AMS0007 Afforestation and reforestation project activities implemented on lands other than wetlands",
       "state": "Maharashtra",
-      "district": "Aurangabad",
+      "district": null,
       "lat": 19.75151,
       "lon": 75.71389
     },
@@ -18951,7 +18951,7 @@
       "developer": "Multiple Project Proponents",
       "methodology": "VM0007 REDD+ Methodology Framework (REDD-MF)",
       "state": "Andhra Pradesh",
-      "district": "Guntur",
+      "district": null,
       "lat": 15.9129,
       "lon": 79.74
     },
@@ -18963,8 +18963,8 @@
       "methodology": "AR-AMS0007 Afforestation and reforestation project activities implemented on lands other than wetlands",
       "state": "Maharashtra",
       "district": "Dhule",
-      "lat": null,
-      "lon": null
+      "lat": 21.8069,
+      "lon": 74.1332
     },
     {
       "id": "VCS4048",
@@ -18984,7 +18984,7 @@
       "developer": "VEDA CLIMATE CHANGE SOLUTIONS LTD (PP)",
       "methodology": "AR-ACM0003 Afforestation and reforestation of lands except wetlands",
       "state": "Chhattisgarh",
-      "district": "Bastar",
+      "district": null,
       "lat": null,
       "lon": null
     },
@@ -18995,7 +18995,7 @@
       "developer": "Varaha ClimateAg Private Limited (PP)",
       "methodology": "AMS-III.AU. Methane emission reduction by adjusted water management practice in rice cultivation",
       "state": "Madhya Pradesh",
-      "district": "Narsinghpur",
+      "district": null,
       "lat": null,
       "lon": null
     },
@@ -19017,9 +19017,9 @@
       "developer": "Gemcorp Recycling & Technologies Private Limited (PP)",
       "methodology": "AMS-III.J. Avoidance of fossil fuel combustion for carbon dioxide production to be used as raw material for industrial processes",
       "state": "Madhya Pradesh",
-      "district": "Seoni / Shivani",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 22.54285,
+      "lon": 79.61998
     },
     {
       "id": "VCS4105",
@@ -19028,7 +19028,7 @@
       "developer": "Core CarbonX Solutions Pvt. Ltd. (PP)",
       "methodology": "AMS-III.AU. Methane emission reduction by adjusted water management practice in rice cultivation",
       "state": "Telangana",
-      "district": "Karimnagar",
+      "district": null,
       "lat": 18.36694,
       "lon": 78.53888
     },
@@ -19039,7 +19039,7 @@
       "developer": "Core CarbonX Solutions Pvt. Ltd. (PP)",
       "methodology": "AMS-III.AU. Methane emission reduction by adjusted water management practice in rice cultivation",
       "state": "Telangana",
-      "district": "Adilabad",
+      "district": null,
       "lat": 18.91711,
       "lon": 79.5367
     },
@@ -19050,7 +19050,7 @@
       "developer": "Core CarbonX Solutions Pvt. Ltd. (PP)",
       "methodology": "AMS-III.AU. Methane emission reduction by adjusted water management practice in rice cultivation",
       "state": "Telangana",
-      "district": "Khammam",
+      "district": null,
       "lat": 17.54296,
       "lon": 80.22814
     },
@@ -19072,9 +19072,9 @@
       "developer": "Department of Environment, Forest and Climate Change, Government of Uttar Pradesh",
       "methodology": "AR-AMS0007 Afforestation and reforestation project activities implemented on lands other than wetlands",
       "state": "Uttar Pradesh",
-      "district": "Sitapur",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 27.6325,
+      "lon": 80.8869
     },
     {
       "id": "VCS4179",
@@ -19105,9 +19105,9 @@
       "developer": "MicroEnergy Credits Corp (PP)",
       "methodology": "AMS-II.C. Demand-side energy efficiency activities for specific technologies",
       "state": "Maharashtra",
-      "district": "Nagpur",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 20.99555,
+      "lon": 78.98611
     },
     {
       "id": "VCS4202",
@@ -19116,7 +19116,7 @@
       "developer": "VN Foods & Beverages",
       "methodology": "VM0017 Adoption of Sustainable Agricultural Land Management",
       "state": "Rajasthan",
-      "district": "Udaipur",
+      "district": null,
       "lat": null,
       "lon": null
     },
@@ -19126,7 +19126,7 @@
       "registry": "VCS",
       "developer": "Himadri Energy International Private Limited (PP)",
       "methodology": "VM0042 Methodology for Improved Agricultural Land Management",
-      "state": null,
+      "state": "Maharashtra",
       "district": null,
       "lat": null,
       "lon": null
@@ -19138,9 +19138,9 @@
       "developer": "OYU Green Private Limited (PP)",
       "methodology": "AR-ACM0003 Afforestation and reforestation of lands except wetlands",
       "state": "Maharashtra",
-      "district": "Satara",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 17.2777,
+      "lon": 74.1844
     },
     {
       "id": "VCS4224",
@@ -19149,7 +19149,7 @@
       "developer": "M11 Industries Private Limited",
       "methodology": "ACM0017 Production of biodiesel for use as fuel",
       "state": "Karnataka",
-      "district": "Dharwad",
+      "district": null,
       "lat": 15.3173,
       "lon": 75.7139
     },
@@ -19193,7 +19193,7 @@
       "developer": "Kosher Climate India Pvt. Ltd.",
       "methodology": "VM0017 Adoption of Sustainable Agricultural Land Management",
       "state": "Madhya Pradesh",
-      "district": "Sehore",
+      "district": null,
       "lat": null,
       "lon": null
     },
@@ -19204,9 +19204,9 @@
       "developer": "Multiple Project Proponents",
       "methodology": "VM0017 Adoption of Sustainable Agricultural Land Management",
       "state": "Maharashtra",
-      "district": "Sangli",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 16.86763,
+      "lon": 74.57039
     },
     {
       "id": "VCS4267",
@@ -19215,7 +19215,7 @@
       "developer": "Multiple Project Proponents",
       "methodology": "VM0017 Adoption of Sustainable Agricultural Land Management",
       "state": "Odisha",
-      "district": "Dhenkanal",
+      "district": null,
       "lat": 20.94092,
       "lon": 84.80347
     },
@@ -19225,10 +19225,10 @@
       "registry": "VCS",
       "developer": "Phalada Agro Research Foundations Pvt Ltd",
       "methodology": "VM0017 Adoption of Sustainable Agricultural Land Management",
-      "state": "Maharashtra",
-      "district": "Wardha",
-      "lat": 20.5937,
-      "lon": 78.9629
+      "state": null,
+      "district": null,
+      "lat": null,
+      "lon": null
     },
     {
       "id": "VCS4271",
@@ -19236,10 +19236,10 @@
       "registry": "VCS",
       "developer": "Emergent Ventures India Private Limited",
       "methodology": "AR-AMS0007 Afforestation and reforestation project activities implemented on lands other than wetlands",
-      "state": null,
-      "district": null,
-      "lat": null,
-      "lon": null
+      "state": "Maharashtra",
+      "district": "Aurangabad",
+      "lat": 19.7515,
+      "lon": 75.7139
     },
     {
       "id": "VCS4273",
@@ -19248,7 +19248,7 @@
       "developer": "VEDA CLIMATE CHANGE SOLUTIONS LTD (PP)",
       "methodology": "VM0017 Adoption of Sustainable Agricultural Land Management",
       "state": "Andhra Pradesh",
-      "district": "S.P.S. Nellore",
+      "district": null,
       "lat": null,
       "lon": null
     },
@@ -19258,7 +19258,7 @@
       "registry": "VCS",
       "developer": "Multiple Project Proponents",
       "methodology": "VM0017 Adoption of Sustainable Agricultural Land Management",
-      "state": null,
+      "state": "Karnataka",
       "district": null,
       "lat": null,
       "lon": null
@@ -19269,7 +19269,7 @@
       "registry": "VCS",
       "developer": "Okinawa Autotech Internationall Private Limited",
       "methodology": "AMS-III.C. Emission reductions by electric and hybrid vehicles",
-      "state": null,
+      "state": "Madhya Pradesh",
       "district": null,
       "lat": null,
       "lon": null
@@ -19280,7 +19280,7 @@
       "registry": "VCS",
       "developer": "Value Network Ventures Advisory Services PTE. LTD",
       "methodology": "VM0017 Adoption of Sustainable Agricultural Land Management",
-      "state": null,
+      "state": "Maharashtra",
       "district": null,
       "lat": null,
       "lon": null
@@ -19325,7 +19325,7 @@
       "developer": "Kosher Climate India Pvt. Ltd.",
       "methodology": "VM0017 Adoption of Sustainable Agricultural Land Management",
       "state": "Madhya Pradesh",
-      "district": "Hoshangabad",
+      "district": null,
       "lat": null,
       "lon": null
     },
@@ -19369,7 +19369,7 @@
       "developer": "VEDA CLIMATE CHANGE SOLUTIONS LTD (PP)",
       "methodology": "VM0017 Adoption of Sustainable Agricultural Land Management",
       "state": "Telangana",
-      "district": "Nalgonda",
+      "district": null,
       "lat": null,
       "lon": null
     },
@@ -19380,7 +19380,7 @@
       "developer": "VEDA CLIMATE CHANGE SOLUTIONS LTD (PP)",
       "methodology": "VM0017 Adoption of Sustainable Agricultural Land Management",
       "state": "Odisha",
-      "district": "Phulbani ( Kandhamal )",
+      "district": null,
       "lat": null,
       "lon": null
     },
@@ -19424,7 +19424,7 @@
       "developer": "Everest Fleet Private Limited",
       "methodology": "AMS-I.F. Renewable electricity generation for captive use and mini-grid; AMS-III.C. Emission reductions by electric and hybrid vehicles",
       "state": "Maharashtra",
-      "district": "Bombay",
+      "district": null,
       "lat": null,
       "lon": null
     },
@@ -19434,7 +19434,7 @@
       "registry": "VCS",
       "developer": "Ento Proteins Private Limited",
       "methodology": "AMS-III.F. Avoidance of methane emissions through composting",
-      "state": null,
+      "state": "Karnataka",
       "district": null,
       "lat": null,
       "lon": null
@@ -19490,9 +19490,9 @@
       "developer": "Tramontana Impact Limited (PP)",
       "methodology": "VM0050 Energy Efficiency and Fuel-Switch Measures in Cookstoves",
       "state": "Andhra Pradesh",
-      "district": "Visakhapatnam",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 18.01196,
+      "lon": 82.55503
     },
     {
       "id": "VCS4458",
@@ -19567,7 +19567,7 @@
       "developer": "M/S. S& P Feeds Pvt. Ltd.",
       "methodology": "AMS-I.F. Renewable electricity generation for captive use and mini-grid; AMS-III.D. Methane recovery in animal manure management systems",
       "state": "Maharashtra",
-      "district": "Aurangabad",
+      "district": null,
       "lat": 19.7515,
       "lon": 75.7139
     },
@@ -19578,9 +19578,9 @@
       "developer": "Green Cross Agritech Private Limited (PP)",
       "methodology": "AMS-III.F. Avoidance of methane emissions through composting",
       "state": "Gujarat",
-      "district": "Junagadh",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 21.6417,
+      "lon": 69.6293
     },
     {
       "id": "VCS4540",
@@ -19611,9 +19611,9 @@
       "developer": "Uttar Pradesh Forest Department",
       "methodology": "AR-AMS0007 Afforestation and reforestation project activities implemented on lands other than wetlands",
       "state": "Uttar Pradesh",
-      "district": "Bareilly",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 28.2587,
+      "lon": 79.7685
     },
     {
       "id": "VCS4564",
@@ -19633,9 +19633,9 @@
       "developer": "Grow Indigo Private Ltd (PP)",
       "methodology": "VM0042 Methodology for Improved Agricultural Land Management; VM0042 Methodology for Improved Agricultural Land Management",
       "state": "Maharashtra",
-      "district": "Aurangabad",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 19.86993,
+      "lon": 75.79362
     },
     {
       "id": "VCS4577",
@@ -19644,9 +19644,9 @@
       "developer": "Multiple Project Proponents",
       "methodology": "AR-ACM0003 Afforestation and reforestation of lands except wetlands",
       "state": "Telangana",
-      "district": "Nalgonda",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 16.75157,
+      "lon": 79.23309
     },
     {
       "id": "VCS4578",
@@ -19688,7 +19688,7 @@
       "developer": "Multiple Project Proponents",
       "methodology": "AR-AMS0007 Afforestation and reforestation project activities implemented on lands other than wetlands",
       "state": "Gujarat",
-      "district": "Sabarkantha",
+      "district": null,
       "lat": 24.0283,
       "lon": 73.0414
     },
@@ -19710,7 +19710,7 @@
       "developer": "Varaha ClimateAg Private Limited (PP)",
       "methodology": "AR-ACM0003 Afforestation and reforestation of lands except wetlands",
       "state": "Delhi",
-      "district": "West Delhi",
+      "district": null,
       "lat": null,
       "lon": null
     },
@@ -19765,9 +19765,9 @@
       "developer": "Infinite Environmental Solutions LLP",
       "methodology": "AR-AMS0007 Afforestation and reforestation project activities implemented on lands other than wetlands",
       "state": "Karnataka",
-      "district": "Dharwad",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 15.76368,
+      "lon": 75.66845
     },
     {
       "id": "VCS4649",
@@ -19798,9 +19798,9 @@
       "developer": "Shri Maa Marketing Private Limited (PP)",
       "methodology": "VMR0006 Energy Efficiency and Fuel Switch Measures in Thermal Applications",
       "state": "Madhya Pradesh",
-      "district": "Mandsaur",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 24.0734,
+      "lon": 75.0679
     },
     {
       "id": "VCS4662",
@@ -19809,9 +19809,9 @@
       "developer": "Shri Maa Marketing Private Limited (PP)",
       "methodology": "VMR0006 Energy Efficiency and Fuel Switch Measures in Thermal Applications",
       "state": "Madhya Pradesh",
-      "district": "Jabalpur",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 23.1686,
+      "lon": 79.9339
     },
     {
       "id": "VCS4663",
@@ -19820,9 +19820,9 @@
       "developer": "Shri Maa Marketing Private Limited (PP)",
       "methodology": "VMR0006 Energy Efficiency and Fuel Switch Measures in Thermal Applications",
       "state": "Madhya Pradesh",
-      "district": "Raisen",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 23.3327,
+      "lon": 77.7824
     },
     {
       "id": "VCS4664",
@@ -19831,9 +19831,9 @@
       "developer": "Shri Maa Marketing Private Limited (PP)",
       "methodology": "VMR0006 Energy Efficiency and Fuel Switch Measures in Thermal Applications",
       "state": "Madhya Pradesh",
-      "district": "Khargone / West Nimar",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 21.8257,
+      "lon": 75.6184
     },
     {
       "id": "VCS4665",
@@ -19841,7 +19841,7 @@
       "registry": "VCS",
       "developer": "Shri Maa Marketing Private Limited (PP)",
       "methodology": "VMR0006 Energy Efficiency and Fuel Switch Measures in Thermal Applications",
-      "state": null,
+      "state": "Madhya Pradesh",
       "district": null,
       "lat": null,
       "lon": null
@@ -19852,7 +19852,7 @@
       "registry": "VCS",
       "developer": "Shri Maa Marketing Private Limited (PP)",
       "methodology": "VMR0006 Energy Efficiency and Fuel Switch Measures in Thermal Applications",
-      "state": null,
+      "state": "Madhya Pradesh",
       "district": null,
       "lat": null,
       "lon": null
@@ -19864,9 +19864,9 @@
       "developer": "SRCNatura Sure Pvt. Ltd. (PP)",
       "methodology": "VM0044 Methodology for Biochar Utilization in Soil and Non-Soil Applications",
       "state": "Odisha",
-      "district": "Cuttack",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 20.6924,
+      "lon": 86.50357
     },
     {
       "id": "VCS4680",
@@ -19874,8 +19874,8 @@
       "registry": "VCS",
       "developer": "Wardwizard Innovations & Mobility Limited",
       "methodology": "AMS-III.C. Emission reductions by electric and hybrid vehicles",
-      "state": "Maharashtra",
-      "district": "Wardha",
+      "state": null,
+      "district": null,
       "lat": null,
       "lon": null
     },
@@ -19908,9 +19908,9 @@
       "developer": "Multiple Project Proponents",
       "methodology": "VM0047 Afforestation, Reforestation, and Revegetation",
       "state": "Telangana",
-      "district": "Nalgonda",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 17.12306,
+      "lon": 79.20861
     },
     {
       "id": "VCS4717",
@@ -19952,7 +19952,7 @@
       "developer": "Core CarbonX Solutions Pvt. Ltd. (PP)",
       "methodology": "AMS-I.F. Renewable electricity generation for captive use and mini-grid; AMS-III.C. Emission reductions by electric and hybrid vehicles",
       "state": "Delhi",
-      "district": "North West Delhi",
+      "district": null,
       "lat": null,
       "lon": null
     },
@@ -19963,7 +19963,7 @@
       "developer": "Grow Indigo Private Ltd (PP)",
       "methodology": "VM0042 Methodology for Improved Agricultural Land Management",
       "state": "Telangana",
-      "district": "Hyderabad",
+      "district": null,
       "lat": 17.387,
       "lon": 78.491
     },
@@ -19974,7 +19974,7 @@
       "developer": "Grow Indigo Private Ltd (PP)",
       "methodology": "VM0042 Methodology for Improved Agricultural Land Management",
       "state": "Uttar Pradesh",
-      "district": "Lucknow",
+      "district": null,
       "lat": null,
       "lon": null
     },
@@ -20006,7 +20006,7 @@
       "registry": "VCS",
       "developer": "Multiple Project Proponents",
       "methodology": "AMS-I.F. Renewable electricity generation for captive use and mini-grid",
-      "state": null,
+      "state": "Maharashtra",
       "district": null,
       "lat": null,
       "lon": null
@@ -20029,7 +20029,7 @@
       "developer": "Carbisure Tech Private Limited (PP)",
       "methodology": "ACM0003 Partial substitution of fossil fuels in cement or quicklime manufacture",
       "state": "Haryana",
-      "district": "Ambala",
+      "district": null,
       "lat": 30.129,
       "lon": 77.2674
     },
@@ -20062,9 +20062,9 @@
       "developer": "SRCNatura Sure Pvt. Ltd. (PP)",
       "methodology": "VM0044 Methodology for Biochar Utilization in Soil and Non-Soil Applications",
       "state": "Maharashtra",
-      "district": "Akola",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 20.6978,
+      "lon": 77.39161
     },
     {
       "id": "VCS4817",
@@ -20084,7 +20084,7 @@
       "developer": "Core CarbonX Solutions Private Limited (PP)",
       "methodology": "AMS-III.D. Methane recovery in animal manure management systems; AMS-III.F. Avoidance of methane emissions through composting",
       "state": "Chhattisgarh",
-      "district": "Raipur",
+      "district": null,
       "lat": null,
       "lon": null
     },
@@ -20095,9 +20095,9 @@
       "developer": "Climeverse Private Limited dba Equilibrium (PP)",
       "methodology": "VM0042 Methodology for Improved Agricultural Land Management",
       "state": "Andhra Pradesh",
-      "district": "Srikakulam",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 18.16518,
+      "lon": 83.642
     },
     {
       "id": "VCS4852",
@@ -20116,7 +20116,7 @@
       "registry": "VCS",
       "developer": "OYU Green Private Limited (PP)",
       "methodology": "AMS-I.B. Mechanical energy for the user with or without electrical energy",
-      "state": null,
+      "state": "Madhya Pradesh",
       "district": null,
       "lat": null,
       "lon": null
@@ -20128,9 +20128,9 @@
       "developer": "Intellecap Advisory Services Private Limited (PP)",
       "methodology": "AR-ACM0003 Afforestation and reforestation of lands except wetlands",
       "state": "Jharkhand",
-      "district": "Palamau",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 23.877,
+      "lon": 84.3054
     },
     {
       "id": "VCS4862",
@@ -20139,9 +20139,9 @@
       "developer": "Maruti Suzuki India Limited (PP)",
       "methodology": "AM0090 Modal shift in transportation of cargo from road transportation to water or rail transportation",
       "state": "Gujarat",
-      "district": "Ahmedabad",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 23.4977,
+      "lon": 72.0239
     },
     {
       "id": "VCS4866",
@@ -20162,8 +20162,8 @@
       "methodology": "VM0047 Afforestation, Reforestation, and Revegetation",
       "state": "West Bengal",
       "district": "Jalpaiguri",
-      "lat": null,
-      "lon": null
+      "lat": 26.5397,
+      "lon": 89.4601
     },
     {
       "id": "VCS4892",
@@ -20183,9 +20183,9 @@
       "developer": "Urvara Krsi Private Limited (PP)",
       "methodology": "AR-ACM0003 Afforestation and reforestation of lands except wetlands",
       "state": "Odisha",
-      "district": "Koraput",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 19.06318,
+      "lon": 82.59018
     },
     {
       "id": "VCS4908",
@@ -20238,7 +20238,7 @@
       "developer": "Amalgamated Plantations Private Limited (PP)",
       "methodology": "VMR0006 Energy Efficiency and Fuel Switch Measures in Thermal Applications",
       "state": "Assam",
-      "district": "Dibrugarh",
+      "district": null,
       "lat": null,
       "lon": null
     },
@@ -20249,9 +20249,9 @@
       "developer": "Reliance BP Mobility Limited",
       "methodology": "VM0038 Methodology for Electric Vehicle Charging Systems",
       "state": "Haryana",
-      "district": "Gurgaon",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 28.41274,
+      "lon": 77.04255
     },
     {
       "id": "VCS4983",
@@ -20271,7 +20271,7 @@
       "developer": "Ecological Restoration Organization",
       "methodology": "AMS-I.E. Switch from non-renewable biomass for thermal applications by the user",
       "state": "Madhya Pradesh",
-      "district": "Khargone / West Nimar",
+      "district": null,
       "lat": 21.62055,
       "lon": 74.9875
     },
@@ -20282,9 +20282,9 @@
       "developer": "OYU GREEN PTE LTD (PP)",
       "methodology": "VM0047 Afforestation, Reforestation, and Revegetation",
       "state": "Assam",
-      "district": "Karbi Anglong",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 26.1861,
+      "lon": 93.5813
     },
     {
       "id": "VCS4986",
@@ -20304,7 +20304,7 @@
       "developer": "Amalgamated Plantations Private Limited (PP)",
       "methodology": "VM0047 Afforestation, Reforestation, and Revegetation",
       "state": "Assam",
-      "district": "Dibrugarh",
+      "district": null,
       "lat": null,
       "lon": null
     },
@@ -20315,7 +20315,7 @@
       "developer": "Amalgamated Plantations Private Limited (PP)",
       "methodology": "AMS-III.D. Methane recovery in animal manure management systems; AMS-III.F. Avoidance of methane emissions through composting",
       "state": "Assam",
-      "district": "Dibrugarh",
+      "district": null,
       "lat": null,
       "lon": null
     },
@@ -20327,8 +20327,8 @@
       "methodology": "VM0044 Methodology for Biochar Utilization in Soil and Non-Soil Applications",
       "state": null,
       "district": null,
-      "lat": 27.53296,
-      "lon": 85.52314
+      "lat": null,
+      "lon": null
     },
     {
       "id": "VCS5010",
@@ -20382,8 +20382,8 @@
       "methodology": "VMR0006 Energy Efficiency and Fuel Switch Measures in Thermal Applications",
       "state": "Uttarakhand",
       "district": "Chamoli",
-      "lat": null,
-      "lon": null
+      "lat": 30.1341,
+      "lon": 79.3672
     },
     {
       "id": "VCS5056",
@@ -20414,9 +20414,9 @@
       "developer": "Multiple Project Proponents",
       "methodology": "VM0047 Afforestation, Reforestation, and Revegetation",
       "state": "Maharashtra",
-      "district": "Thane",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 19.69711,
+      "lon": 72.76372
     },
     {
       "id": "VCS5099",
@@ -20437,8 +20437,8 @@
       "methodology": "AMS-I.E. Switch from non-renewable biomass for thermal applications by the user; AMS-III.D. Methane recovery in animal manure management systems",
       "state": "Gujarat",
       "district": "Kheda",
-      "lat": null,
-      "lon": null
+      "lat": 22.9092,
+      "lon": 73.288
     },
     {
       "id": "VCS5123",
@@ -20446,10 +20446,10 @@
       "registry": "VCS",
       "developer": "Emergent Ventures India Private Limited",
       "methodology": "VM0047 Afforestation, Reforestation, and Revegetation",
-      "state": "Telangana",
-      "district": "Khammam",
-      "lat": null,
-      "lon": null
+      "state": "Andhra Pradesh",
+      "district": null,
+      "lat": 17.66666,
+      "lon": 80.93333
     },
     {
       "id": "VCS5134",
@@ -20458,7 +20458,7 @@
       "developer": "Varaha ClimateAg Private Limited (PP)",
       "methodology": "VM0047 Afforestation, Reforestation, and Revegetation",
       "state": "Madhya Pradesh",
-      "district": "Jabalpur",
+      "district": null,
       "lat": null,
       "lon": null
     },
@@ -20469,7 +20469,7 @@
       "developer": "Multiple Project Proponents",
       "methodology": "VM0042 Methodology for Improved Agricultural Land Management",
       "state": "Uttar Pradesh",
-      "district": "Jhansi",
+      "district": null,
       "lat": 25.43333,
       "lon": 78.56667
     },
@@ -20480,7 +20480,7 @@
       "developer": "LTIMindtree Ltd.",
       "methodology": "VM0047 Afforestation, Reforestation, and Revegetation",
       "state": "Madhya Pradesh",
-      "district": "Raisen",
+      "district": null,
       "lat": null,
       "lon": null
     },
@@ -20491,9 +20491,9 @@
       "developer": "Qmark Foundation for Sustainable Livelihood Development",
       "methodology": "VM0042 Methodology for Improved Agricultural Land Management",
       "state": "Uttar Pradesh",
-      "district": "Varanasi",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 25.47226,
+      "lon": 83.05693
     },
     {
       "id": "VCS5163",
@@ -20513,9 +20513,9 @@
       "developer": "Multiple Project Proponents",
       "methodology": "AMS-I.F. Renewable electricity generation for captive use and mini-grid",
       "state": "Tamil Nadu",
-      "district": "Salem",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 11.65903,
+      "lon": 78.19614
     },
     {
       "id": "VCS5194",
@@ -20535,9 +20535,9 @@
       "developer": "UPGRID SOLUTIONS PRIVATE LIMITED (PP)",
       "methodology": "VM0038 Methodology for Electric Vehicle Charging Systems",
       "state": "Uttar Pradesh",
-      "district": "Ghaziabad",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 28.58801,
+      "lon": 77.33627
     },
     {
       "id": "VCS5198",
@@ -20557,7 +20557,7 @@
       "developer": "GKF Agroforestry Pvt Ltd",
       "methodology": "VM0047 Afforestation, Reforestation, and Revegetation",
       "state": "Karnataka",
-      "district": "Kolar",
+      "district": null,
       "lat": null,
       "lon": null
     },
@@ -20579,9 +20579,9 @@
       "developer": "Multiple Project Proponents",
       "methodology": "VM0047 Afforestation, Reforestation, and Revegetation",
       "state": "Maharashtra",
-      "district": "Solapur",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 17.6567,
+      "lon": 76.1302
     },
     {
       "id": "VCS5227",
@@ -20591,8 +20591,8 @@
       "methodology": "VM0042 Methodology for Improved Agricultural Land Management",
       "state": "Odisha",
       "district": "Bolangir",
-      "lat": null,
-      "lon": null
+      "lat": 20.5534,
+      "lon": 83.0093
     },
     {
       "id": "VCS5230",
@@ -20601,7 +20601,7 @@
       "developer": "Offset Financial Holdings LLC",
       "methodology": "AMS-III.AV. Low greenhouse gas emitting safe drinking water production systems",
       "state": "Tamil Nadu",
-      "district": "Tiruchirapalli / Trichy",
+      "district": null,
       "lat": null,
       "lon": null
     },
@@ -20612,9 +20612,9 @@
       "developer": "National Bank for Agriculture and Rural Development (PP)",
       "methodology": "VM0042 Methodology for Improved Agricultural Land Management",
       "state": "Punjab",
-      "district": "Jalandhar",
-      "lat": 31.1471,
-      "lon": 75.3412
+      "district": null,
+      "lat": null,
+      "lon": null
     },
     {
       "id": "VCS5239",
@@ -20633,7 +20633,7 @@
       "registry": "VCS",
       "developer": "National Bank for Agriculture and Rural Development (PP)",
       "methodology": "VM0042 Methodology for Improved Agricultural Land Management",
-      "state": null,
+      "state": "Maharashtra",
       "district": null,
       "lat": null,
       "lon": null
@@ -20644,7 +20644,7 @@
       "registry": "VCS",
       "developer": "National Bank for Agriculture and Rural Development (PP)",
       "methodology": "VM0047 Afforestation, Reforestation, and Revegetation",
-      "state": null,
+      "state": "Karnataka",
       "district": null,
       "lat": null,
       "lon": null
@@ -20677,7 +20677,7 @@
       "registry": "VCS",
       "developer": "National Bank for Agriculture and Rural Development (PP)",
       "methodology": "VM0047 Afforestation, Reforestation, and Revegetation",
-      "state": null,
+      "state": "Assam",
       "district": null,
       "lat": null,
       "lon": null
@@ -20689,7 +20689,7 @@
       "developer": "National Bank for Agriculture and Rural Development (PP)",
       "methodology": "VM0042 Methodology for Improved Agricultural Land Management",
       "state": "Maharashtra",
-      "district": "Aurangabad",
+      "district": null,
       "lat": 19.7515,
       "lon": 75.7139
     },
@@ -20700,7 +20700,7 @@
       "developer": "National Bank for Agriculture and Rural Development (PP)",
       "methodology": "VM0042 Methodology for Improved Agricultural Land Management",
       "state": "Uttarakhand",
-      "district": "Garhwal",
+      "district": null,
       "lat": null,
       "lon": null
     },
@@ -20711,7 +20711,7 @@
       "developer": "National Bank for Agriculture and Rural Development (PP)",
       "methodology": "VM0042 Methodology for Improved Agricultural Land Management",
       "state": "Madhya Pradesh",
-      "district": "Narsinghpur",
+      "district": null,
       "lat": null,
       "lon": null
     },
@@ -20755,9 +20755,9 @@
       "developer": "Multiple Project Proponents",
       "methodology": "AMS-I.F. Renewable electricity generation for captive use and mini-grid; AMS-III.C. Emission reductions by electric and hybrid vehicles; VM0038 Methodology for Electric Vehicle Charging Systems",
       "state": "Kerala",
-      "district": "Thrissur",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 10.3806,
+      "lon": 76.2977
     },
     {
       "id": "VCS5300",
@@ -20765,7 +20765,7 @@
       "registry": "VCS",
       "developer": "TVS Motor Company Limited",
       "methodology": "AMS-III.C. Emission reductions by electric and hybrid vehicles",
-      "state": null,
+      "state": "Madhya Pradesh",
       "district": null,
       "lat": null,
       "lon": null
@@ -20778,8 +20778,8 @@
       "methodology": "VM0033 Methodology for Tidal Wetland and Seagrass Restoration",
       "state": "Gujarat",
       "district": null,
-      "lat": null,
-      "lon": null
+      "lat": 21.50348,
+      "lon": 72.65435
     },
     {
       "id": "VCS5316",
@@ -20854,9 +20854,9 @@
       "developer": "Removall (PP)",
       "methodology": "VM0047 Afforestation, Reforestation, and Revegetation",
       "state": "Assam",
-      "district": "Sibsagar",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 26.83822,
+      "lon": 94.57131
     },
     {
       "id": "VCS5383",
@@ -20864,7 +20864,7 @@
       "registry": "VCS",
       "developer": "Multiple Project Proponents",
       "methodology": "VM0047 Afforestation, Reforestation, and Revegetation",
-      "state": null,
+      "state": "Karnataka",
       "district": null,
       "lat": null,
       "lon": null
@@ -20888,8 +20888,8 @@
       "methodology": "VM0033 Methodology for Tidal Wetland and Seagrass Restoration",
       "state": null,
       "district": null,
-      "lat": 20.53333,
-      "lon": 88.08333
+      "lat": null,
+      "lon": null
     },
     {
       "id": "VCS5401",
@@ -20942,9 +20942,9 @@
       "developer": "Multiple Project Proponents",
       "methodology": "AMS-III.C. Emission reductions by electric and hybrid vehicles",
       "state": "Delhi",
-      "district": "South Delhi",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 28.5506,
+      "lon": 77.2505
     },
     {
       "id": "VCS5509",
@@ -20964,7 +20964,7 @@
       "developer": "Spark Bio Gas Private Limited (PP)",
       "methodology": "AMS-III.AO. Methane recovery through controlled anaerobic digestion",
       "state": "Tamil Nadu",
-      "district": "Chengalpattu MGR / Kanchipuram",
+      "district": null,
       "lat": 13.14975,
       "lon": 80.25847
     },
@@ -21041,7 +21041,7 @@
       "developer": "Equiblue Alliance LLP (PP)",
       "methodology": "VM0044 Methodology for Biochar Utilization in Soil and Non-Soil Applications",
       "state": "Tamil Nadu",
-      "district": "Thirunelveli",
+      "district": null,
       "lat": 9.32971,
       "lon": 78.10402
     },
@@ -21074,9 +21074,9 @@
       "developer": "Infinite Environmental Solutions Limited (PP)",
       "methodology": "VM0047 Afforestation, Reforestation, and Revegetation",
       "state": "Maharashtra",
-      "district": "Nasik",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 20.25546,
+      "lon": 74.01441
     },
     {
       "id": "VCS5593",
@@ -21085,9 +21085,9 @@
       "developer": "Infinite Environmental Solutions Limited (PP)",
       "methodology": "VM0047 Afforestation, Reforestation, and Revegetation",
       "state": "Odisha",
-      "district": "Puri",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 20.13274,
+      "lon": 85.5592
     },
     {
       "id": "VCS5594",
@@ -21096,9 +21096,9 @@
       "developer": "Infinite Environmental Solutions Limited (PP)",
       "methodology": "VM0047 Afforestation, Reforestation, and Revegetation",
       "state": "Assam",
-      "district": "Sibsagar",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 26.53899,
+      "lon": 94.12898
     },
     {
       "id": "VCS5595",
@@ -21106,7 +21106,7 @@
       "registry": "VCS",
       "developer": "Asvata Climate Solutions Private Limited (PP)",
       "methodology": "VM0042 Methodology for Improved Agricultural Land Management",
-      "state": null,
+      "state": "Maharashtra",
       "district": null,
       "lat": null,
       "lon": null
@@ -21129,9 +21129,9 @@
       "developer": "BIOSPARK ENERGY PRIVATE LIMITED (PP)",
       "methodology": "AMS-I.C. Thermal energy production with or without electricity; AMS-III.AO. Methane recovery through controlled anaerobic digestion; AMS-III.D. Methane recovery in animal manure management systems",
       "state": "Uttar Pradesh",
-      "district": "Muzaffarnagar",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 29.40277,
+      "lon": 77.77166
     },
     {
       "id": "VCS5616",
@@ -21139,7 +21139,7 @@
       "registry": "VCS",
       "developer": "TI Clean Mobility Private Limited",
       "methodology": "AMS-III.C. Emission reductions by electric and hybrid vehicles",
-      "state": null,
+      "state": "Madhya Pradesh",
       "district": null,
       "lat": null,
       "lon": null
@@ -21150,7 +21150,7 @@
       "registry": "VCS",
       "developer": "eVerse.AI Private Limited (PP)",
       "methodology": "VM0041 Methodology for the Reduction of Enteric Methane Emissions from Ruminants through the Use of Feed Ingredients",
-      "state": null,
+      "state": "Maharashtra",
       "district": null,
       "lat": null,
       "lon": null
@@ -21195,9 +21195,9 @@
       "developer": "Multiple Project Proponents",
       "methodology": "AMS-III.AO. Methane recovery through controlled anaerobic digestion; AMS-III.AQ. Introduction of Bio-CNG in transportation applications; AMS-III.D. Methane recovery in animal manure management systems",
       "state": "Uttar Pradesh",
-      "district": "Hardoi",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 27.4123,
+      "lon": 80.36458
     },
     {
       "id": "VCS5690",
@@ -21228,9 +21228,9 @@
       "developer": "Climate Connect Digital Ltd (PP)",
       "methodology": "VM0047 Afforestation, Reforestation, and Revegetation",
       "state": "Haryana",
-      "district": "Karnal",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 29.7253,
+      "lon": 76.3637
     },
     {
       "id": "VCS5715",
@@ -21272,9 +21272,9 @@
       "developer": "Prithviposhan Pvt.Ltd (PP)",
       "methodology": "VM0044 Methodology for Biochar Utilization in Soil and Non-Soil Applications",
       "state": "Rajasthan",
-      "district": "Sirohi",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 24.72617,
+      "lon": 72.39725
     },
     {
       "id": "VCS5805",
@@ -21282,7 +21282,7 @@
       "registry": "VCS",
       "developer": "Climeverse Private Limited dba Equilibrium (PP)",
       "methodology": "VM0033 Methodology for Tidal Wetland and Seagrass Restoration",
-      "state": null,
+      "state": "West Bengal",
       "district": null,
       "lat": 21.89467,
       "lon": 88.15597
@@ -21305,7 +21305,7 @@
       "developer": "Fidelis Enviro Private Limited (PP)",
       "methodology": "VM0047 Afforestation, Reforestation, and Revegetation",
       "state": "Uttar Pradesh",
-      "district": "Hardoi",
+      "district": null,
       "lat": null,
       "lon": null
     },
@@ -21316,9 +21316,9 @@
       "developer": "M/S. Eastern Organic Fertilizer Pvt. Ltd. (EOFPL)",
       "methodology": "ACM0022 Alternative waste treatment processes",
       "state": "West Bengal",
-      "district": "Jalpaiguri",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 26.74569,
+      "lon": 88.44806
     },
     {
       "id": "VCS5846",
@@ -21327,9 +21327,9 @@
       "developer": "Kosher Climate India Pvt. Ltd.",
       "methodology": "VM0042 Methodology for Improved Agricultural Land Management",
       "state": "Maharashtra",
-      "district": "Aurangabad",
-      "lat": 19.66,
-      "lon": 75.3
+      "district": null,
+      "lat": null,
+      "lon": null
     },
     {
       "id": "VCS5872",
@@ -21338,9 +21338,9 @@
       "developer": "Clean Max Aranyam Private Limited",
       "methodology": "VM0047 Afforestation, Reforestation, and Revegetation",
       "state": "Maharashtra",
-      "district": "Aurangabad",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 19.88092,
+      "lon": 75.32651
     },
     {
       "id": "VCS5888",
@@ -21349,7 +21349,7 @@
       "developer": "Assam Environment and Forest Department (AEFD)",
       "methodology": "VM0047 Afforestation, Reforestation, and Revegetation",
       "state": "Assam",
-      "district": "Nagaon",
+      "district": null,
       "lat": null,
       "lon": null
     },
@@ -21360,9 +21360,9 @@
       "developer": "AgriCapture, Inc. (PP)",
       "methodology": "VM0051 Improved Management in Rice Production Systems",
       "state": "Telangana",
-      "district": "Hyderabad",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 17.3884,
+      "lon": 78.4664
     },
     {
       "id": "VCS5893",
@@ -21382,7 +21382,7 @@
       "developer": "Multiple Project Proponents",
       "methodology": "AMS-III.AO. Methane recovery through controlled anaerobic digestion; AMS-III.D. Methane recovery in animal manure management systems",
       "state": "Maharashtra",
-      "district": "Yeotmal",
+      "district": null,
       "lat": null,
       "lon": null
     },
@@ -21393,7 +21393,7 @@
       "developer": "Iora Ecological Solutions Private Limited (PP)",
       "methodology": "VM0047 Afforestation, Reforestation, and Revegetation",
       "state": "Telangana",
-      "district": "Nalgonda",
+      "district": null,
       "lat": null,
       "lon": null
     },
@@ -21437,9 +21437,9 @@
       "developer": "The Good Rice Alliance Private Limited (PP)",
       "methodology": "VM0051 Improved Management in Rice Production Systems",
       "state": "Telangana",
-      "district": "Nalgonda",
-      "lat": 17.05044,
-      "lon": 79.26692
+      "district": null,
+      "lat": null,
+      "lon": null
     },
     {
       "id": "VCS5941",
@@ -21470,7 +21470,7 @@
       "developer": "Freyr Energy Services Private Limited",
       "methodology": "AMS-I.F. Renewable electricity generation for captive use and mini-grid",
       "state": "Maharashtra",
-      "district": "Wardha",
+      "district": null,
       "lat": null,
       "lon": null
     },
@@ -21481,9 +21481,9 @@
       "developer": "Proclime Services Private Limited (PP)",
       "methodology": "VM0042 Methodology for Improved Agricultural Land Management",
       "state": "Himachal Pradesh",
-      "district": "Kangra",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 31.67631,
+      "lon": 76.4557
     },
     {
       "id": "VCS5983",
@@ -21492,9 +21492,9 @@
       "developer": "Multiple Project Proponents",
       "methodology": "VM0047 Afforestation, Reforestation, and Revegetation",
       "state": "Gujarat",
-      "district": "Vadodara / Baroda",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 22.14541,
+      "lon": 73.2975
     },
     {
       "id": "VCS5986",
@@ -21657,9 +21657,9 @@
       "developer": "Multiple Project Proponents",
       "methodology": "VM0047 Afforestation, Reforestation, and Revegetation",
       "state": "Meghalaya",
-      "district": "Ri Bhoi",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 25.8833,
+      "lon": 91.9833
     },
     {
       "id": "VCS6071",
@@ -21690,9 +21690,9 @@
       "developer": "Iora Ecological Solutions Private Limited (PP)",
       "methodology": "VM0047 Afforestation, Reforestation, and Revegetation",
       "state": "Telangana",
-      "district": "Hyderabad",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 17.38405,
+      "lon": 78.45636
     },
     {
       "id": "VCS6095",
@@ -21701,7 +21701,7 @@
       "developer": "AGBIOTECH Co., Ltd. (PP)",
       "methodology": "VM0042 Methodology for Improved Agricultural Land Management",
       "state": "Karnataka",
-      "district": "Chitradurga",
+      "district": null,
       "lat": 14.4641,
       "lon": 75.92166
     },
@@ -21811,9 +21811,9 @@
       "developer": "Reliance Industries Limited (PP)",
       "methodology": "AMS-III.AO. Methane recovery through controlled anaerobic digestion; AMS-III.AQ. Introduction of Bio-CNG in transportation applications",
       "state": "Maharashtra",
-      "district": "Nagpur",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 21.16596,
+      "lon": 79.37988
     },
     {
       "id": "VCS6136",
@@ -21844,7 +21844,7 @@
       "developer": "UPL Sustainable Agri Solutions Limited (PP)",
       "methodology": "VMD0051 Methods for Monitoring of Carbon Stock Changes and Greenhouse Gas Emissions and Removals in Tidal Wetland Restoration and Conservation Project Activities (M-TW)",
       "state": "Maharashtra",
-      "district": "Parbhani",
+      "district": null,
       "lat": null,
       "lon": null
     },
@@ -21855,9 +21855,9 @@
       "developer": "Proclime Services Private Limited (PP)",
       "methodology": "VM0042 Methodology for Improved Agricultural Land Management",
       "state": "Karnataka",
-      "district": "Kodagu / Coorg",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 12.50994,
+      "lon": 75.96142
     },
     {
       "id": "VCS6149",
@@ -21909,8 +21909,8 @@
       "registry": "VCS",
       "developer": "EY Global Delivery Services India LLP (PP)",
       "methodology": "VM0047 Afforestation, Reforestation, and Revegetation",
-      "state": "Maharashtra",
-      "district": "Wardha",
+      "state": null,
+      "district": null,
       "lat": null,
       "lon": null
     },
@@ -21943,7 +21943,7 @@
       "developer": "GREENGLOBE AGRI VENTURE PRIVATE LIMITED (PP)",
       "methodology": "VM0051 Improved Management in Rice Production Systems",
       "state": "Madhya Pradesh",
-      "district": "Chhindwara",
+      "district": null,
       "lat": null,
       "lon": null
     },
@@ -21987,9 +21987,9 @@
       "developer": "Kisanvishaw Agro Forestry Private Limited (PP)",
       "methodology": "VM0047 Afforestation, Reforestation, and Revegetation",
       "state": "Maharashtra",
-      "district": "Wardha",
-      "lat": null,
-      "lon": null
+      "district": null,
+      "lat": 20.53254,
+      "lon": 78.47614
     },
     {
       "id": "VCS6203",
@@ -22008,10 +22008,10 @@
       "registry": "VCS",
       "developer": "String Bio Private Limited (PP)",
       "methodology": "VM0051 Improved Management in Rice Production Systems",
-      "state": "Maharashtra",
-      "district": "Wardha",
-      "lat": 20.5937,
-      "lon": 78.9629
+      "state": null,
+      "district": null,
+      "lat": null,
+      "lon": null
     },
     {
       "id": "VCS6207",
@@ -22196,7 +22196,7 @@
       "developer": "REHRA MAHILA KISAN FARMER PRODUCER COMPANY LIMITED (PP)",
       "methodology": "VM0042 Methodology for Improved Agricultural Land Management",
       "state": "Uttar Pradesh",
-      "district": "Gorakhpur",
+      "district": null,
       "lat": null,
       "lon": null
     },
