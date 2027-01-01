@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-01T07:08:03Z",
+  "generated_at": "2027-01-01T20:06:32Z",
   "sources": [
     {
       "id": "india_vcm_core",
@@ -9,8 +9,8 @@
       "ok": true,
       "items_raw": 60,
       "error": null,
-      "items": 24,
-      "last_success": "2027-01-01T07:08:03Z"
+      "items": 28,
+      "last_success": "2027-01-01T20:06:32Z"
     },
     {
       "id": "india_carbon_projects",
@@ -19,8 +19,8 @@
       "ok": true,
       "items_raw": 48,
       "error": null,
-      "items": 14,
-      "last_success": "2027-01-01T07:08:03Z"
+      "items": 16,
+      "last_success": "2027-01-01T20:06:32Z"
     },
     {
       "id": "india_registry_projects",
@@ -29,8 +29,8 @@
       "ok": true,
       "items_raw": 50,
       "error": null,
-      "items": 16,
-      "last_success": "2027-01-01T07:08:03Z"
+      "items": 14,
+      "last_success": "2027-01-01T20:06:32Z"
     },
     {
       "id": "india_issuance_retirement",
@@ -40,7 +40,7 @@
       "items_raw": 45,
       "error": null,
       "items": 2,
-      "last_success": "2027-01-01T07:08:03Z"
+      "last_success": "2027-01-01T20:06:32Z"
     },
     {
       "id": "india_carbon_market_policy",
@@ -50,17 +50,17 @@
       "items_raw": 60,
       "error": null,
       "items": 14,
-      "last_success": "2027-01-01T07:08:03Z"
+      "last_success": "2027-01-01T20:06:32Z"
     },
     {
       "id": "india_ccts_methodologies",
       "name": "CCTS methodologies and consultations",
       "url": "https://news.google.com/rss/search?q=India+CCTS+%28methodology+OR+methodologies+OR+consultation+OR+offset+OR+accreditation+OR+verification+OR+validation%29&hl=en-IN&gl=IN&ceid=IN:en",
       "ok": true,
-      "items_raw": 47,
+      "items_raw": 48,
       "error": null,
       "items": 9,
-      "last_success": "2027-01-01T07:08:03Z"
+      "last_success": "2027-01-01T20:06:32Z"
     },
     {
       "id": "india_article6",
@@ -70,7 +70,7 @@
       "items_raw": 50,
       "error": null,
       "items": 14,
-      "last_success": "2027-01-01T07:08:03Z"
+      "last_success": "2027-01-01T20:06:32Z"
     },
     {
       "id": "india_carbon_market_launch",
@@ -80,7 +80,7 @@
       "items_raw": 45,
       "error": null,
       "items": 3,
-      "last_success": "2027-01-01T07:08:03Z"
+      "last_success": "2027-01-01T20:06:32Z"
     },
     {
       "id": "bee_official",
@@ -90,7 +90,7 @@
       "items_raw": 45,
       "error": null,
       "items": 32,
-      "last_success": "2027-01-01T07:08:03Z"
+      "last_success": "2027-01-01T20:06:32Z"
     },
     {
       "id": "pib_official",
@@ -100,7 +100,7 @@
       "items_raw": 45,
       "error": null,
       "items": 14,
-      "last_success": "2027-01-01T07:08:03Z"
+      "last_success": "2027-01-01T20:06:32Z"
     },
     {
       "id": "moefcc_official",
@@ -110,7 +110,7 @@
       "items_raw": 40,
       "error": null,
       "items": 8,
-      "last_success": "2027-01-01T07:08:03Z"
+      "last_success": "2027-01-01T20:06:32Z"
     },
     {
       "id": "power_ministry_official",
@@ -120,7 +120,7 @@
       "items_raw": 14,
       "error": null,
       "items": 3,
-      "last_success": "2027-01-01T07:08:03Z"
+      "last_success": "2027-01-01T20:06:32Z"
     },
     {
       "id": "mnre_official",
@@ -130,7 +130,7 @@
       "items_raw": 17,
       "error": null,
       "items": 2,
-      "last_success": "2027-01-01T07:08:03Z"
+      "last_success": "2027-01-01T20:06:32Z"
     },
     {
       "id": "verra_official",
@@ -140,7 +140,7 @@
       "items_raw": 45,
       "error": null,
       "items": 9,
-      "last_success": "2027-01-01T07:08:03Z"
+      "last_success": "2027-01-01T20:06:32Z"
     },
     {
       "id": "verra_global_relevant",
@@ -150,7 +150,7 @@
       "items_raw": 35,
       "error": null,
       "items": 0,
-      "last_success": "2027-01-01T07:08:03Z"
+      "last_success": "2027-01-01T20:06:32Z"
     },
     {
       "id": "gold_standard_official",
@@ -160,7 +160,7 @@
       "items_raw": 45,
       "error": null,
       "items": 10,
-      "last_success": "2027-01-01T07:08:03Z"
+      "last_success": "2027-01-01T20:06:32Z"
     },
     {
       "id": "gold_standard_global_relevant",
@@ -170,7 +170,7 @@
       "items_raw": 35,
       "error": null,
       "items": 0,
-      "last_success": "2027-01-01T07:08:03Z"
+      "last_success": "2027-01-01T20:06:32Z"
     },
     {
       "id": "unfccc_official",
@@ -180,7 +180,7 @@
       "items_raw": 40,
       "error": null,
       "items": 1,
-      "last_success": "2027-01-01T07:08:03Z"
+      "last_success": "2027-01-01T20:06:32Z"
     },
     {
       "id": "integrity_standards",
@@ -190,7 +190,7 @@
       "items_raw": 40,
       "error": null,
       "items": 0,
-      "last_success": "2027-01-01T07:08:03Z"
+      "last_success": "2027-01-01T20:06:32Z"
     },
     {
       "id": "carbon_pulse_india",
@@ -200,7 +200,7 @@
       "items_raw": 55,
       "error": null,
       "items": 13,
-      "last_success": "2027-01-01T07:08:03Z"
+      "last_success": "2027-01-01T20:06:32Z"
     },
     {
       "id": "carbon_pulse_projects",
@@ -210,7 +210,7 @@
       "items_raw": 45,
       "error": null,
       "items": 5,
-      "last_success": "2027-01-01T07:08:03Z"
+      "last_success": "2027-01-01T20:06:32Z"
     },
     {
       "id": "carbon_herald_india",
@@ -220,7 +220,7 @@
       "items_raw": 35,
       "error": null,
       "items": 10,
-      "last_success": "2027-01-01T07:08:03Z"
+      "last_success": "2027-01-01T20:06:32Z"
     },
     {
       "id": "business_standard_india",
@@ -230,7 +230,7 @@
       "items_raw": 55,
       "error": null,
       "items": 4,
-      "last_success": "2027-01-01T07:08:03Z"
+      "last_success": "2027-01-01T20:06:32Z"
     },
     {
       "id": "economic_times_india",
@@ -240,7 +240,7 @@
       "items_raw": 50,
       "error": null,
       "items": 2,
-      "last_success": "2027-01-01T07:08:03Z"
+      "last_success": "2027-01-01T20:06:32Z"
     },
     {
       "id": "mint_india",
@@ -250,7 +250,7 @@
       "items_raw": 45,
       "error": null,
       "items": 5,
-      "last_success": "2027-01-01T07:08:03Z"
+      "last_success": "2027-01-01T20:06:32Z"
     },
     {
       "id": "moneycontrol_india",
@@ -260,17 +260,17 @@
       "items_raw": 50,
       "error": null,
       "items": 1,
-      "last_success": "2027-01-01T07:08:03Z"
+      "last_success": "2027-01-01T20:06:32Z"
     },
     {
       "id": "businessline_india",
       "name": "BusinessLine",
-      "url": "https://news.google.com/rss/search?q=site%3Athehindubusinessline.com+India+%28%22carbon+credits%22+OR+%22carbon+market%22+OR+CCTS+OR+%22carbon+offset%22%29&hl=en-IN&gl=IN&ceid=IN:en",
-      "ok": true,
-      "items_raw": 45,
-      "error": null,
-      "items": 4,
-      "last_success": "2027-01-01T07:08:03Z"
+      "url": null,
+      "ok": false,
+      "items_raw": 0,
+      "error": "<unknown>:2:252: not well-formed (invalid token)",
+      "items": 0,
+      "last_success": null
     },
     {
       "id": "financial_express_india",
@@ -280,7 +280,7 @@
       "items_raw": 40,
       "error": null,
       "items": 1,
-      "last_success": "2027-01-01T07:08:03Z"
+      "last_success": "2027-01-01T20:06:32Z"
     },
     {
       "id": "reuters_india",
@@ -289,8 +289,8 @@
       "ok": true,
       "items_raw": 40,
       "error": null,
-      "items": 17,
-      "last_success": "2027-01-01T07:08:03Z"
+      "items": 20,
+      "last_success": "2027-01-01T20:06:32Z"
     },
     {
       "id": "mongabay_india",
@@ -300,7 +300,7 @@
       "items_raw": 40,
       "error": null,
       "items": 6,
-      "last_success": "2027-01-01T07:08:03Z"
+      "last_success": "2027-01-01T20:06:32Z"
     },
     {
       "id": "downtoearth_india",
@@ -310,7 +310,7 @@
       "items_raw": 40,
       "error": null,
       "items": 6,
-      "last_success": "2027-01-01T07:08:03Z"
+      "last_success": "2027-01-01T20:06:32Z"
     },
     {
       "id": "the_hindu_climate",
@@ -320,7 +320,7 @@
       "items_raw": 35,
       "error": null,
       "items": 3,
-      "last_success": "2027-01-01T07:08:03Z"
+      "last_success": "2027-01-01T20:06:32Z"
     },
     {
       "id": "indian_express_climate",
@@ -329,8 +329,8 @@
       "ok": true,
       "items_raw": 35,
       "error": null,
-      "items": 9,
-      "last_success": "2027-01-01T07:08:03Z"
+      "items": 0,
+      "last_success": "2027-01-01T20:06:32Z"
     },
     {
       "id": "india_nature_projects",
@@ -340,7 +340,7 @@
       "items_raw": 50,
       "error": null,
       "items": 15,
-      "last_success": "2027-01-01T07:08:03Z"
+      "last_success": "2027-01-01T20:06:32Z"
     },
     {
       "id": "india_household_projects",
@@ -350,7 +350,7 @@
       "items_raw": 50,
       "error": null,
       "items": 9,
-      "last_success": "2027-01-01T07:08:03Z"
+      "last_success": "2027-01-01T20:06:32Z"
     },
     {
       "id": "india_methane_agriculture",
@@ -359,8 +359,8 @@
       "ok": true,
       "items_raw": 50,
       "error": null,
-      "items": 15,
-      "last_success": "2027-01-01T07:08:03Z"
+      "items": 13,
+      "last_success": "2027-01-01T20:06:32Z"
     },
     {
       "id": "india_biochar_removals",
@@ -370,7 +370,7 @@
       "items_raw": 45,
       "error": null,
       "items": 15,
-      "last_success": "2027-01-01T07:08:03Z"
+      "last_success": "2027-01-01T20:06:32Z"
     },
     {
       "id": "india_renewables_carbon",
@@ -379,8 +379,8 @@
       "ok": true,
       "items_raw": 45,
       "error": null,
-      "items": 6,
-      "last_success": "2027-01-01T07:08:03Z"
+      "items": 7,
+      "last_success": "2027-01-01T20:06:32Z"
     },
     {
       "id": "india_developer_activity",
@@ -389,18 +389,18 @@
       "ok": true,
       "items_raw": 60,
       "error": null,
-      "items": 13,
-      "last_success": "2027-01-01T07:08:03Z"
+      "items": 12,
+      "last_success": "2027-01-01T20:06:32Z"
     },
     {
       "id": "india_carbon_transactions",
       "name": "India carbon-credit transactions",
-      "url": "https://news.google.com/rss/search?q=India+%28buyer+OR+purchase+OR+offtake+OR+transaction+OR+sale+OR+acquisition+OR+investment%29+%28%22carbon+credits%22+OR+%22carbon+offsets%22%29&hl=en-IN&gl=IN&ceid=IN:en",
-      "ok": true,
-      "items_raw": 55,
-      "error": null,
-      "items": 4,
-      "last_success": "2027-01-01T07:08:03Z"
+      "url": null,
+      "ok": false,
+      "items_raw": 0,
+      "error": "<unknown>:2:252: not well-formed (invalid token)",
+      "items": 0,
+      "last_success": null
     },
     {
       "id": "india_project_registration",
@@ -410,7 +410,7 @@
       "items_raw": 50,
       "error": null,
       "items": 4,
-      "last_success": "2027-01-01T07:08:03Z"
+      "last_success": "2027-01-01T20:06:32Z"
     },
     {
       "id": "india_vcm_integrity",
@@ -420,7 +420,7 @@
       "items_raw": 45,
       "error": null,
       "items": 2,
-      "last_success": "2027-01-01T07:08:03Z"
+      "last_success": "2027-01-01T20:06:32Z"
     },
     {
       "id": "india_carbon_research",
@@ -429,28 +429,28 @@
       "ok": true,
       "items_raw": 40,
       "error": null,
-      "items": 2,
-      "last_success": "2027-01-01T07:08:03Z"
+      "items": 5,
+      "last_success": "2027-01-01T20:06:32Z"
     }
   ],
   "counts": {
-    "total": 137,
-    "mapped": 17,
+    "total": 144,
+    "mapped": 19,
     "project": 0,
     "district": 6,
-    "state": 11,
-    "national": 103,
+    "state": 13,
+    "national": 108,
     "unresolved": 17
   },
   "reference": {
     "base": "https://indiavcm.com/data/reference/",
     "errors": [],
-    "loaded_at": "2027-01-01T06:51:35Z"
+    "loaded_at": "2027-01-01T19:50:51Z"
   },
   "window_days": 90,
   "pipeline": {
-    "raw_items": 1906,
-    "accepted_this_run": 416,
-    "stored_items": 368
+    "raw_items": 1807,
+    "accepted_this_run": 410,
+    "stored_items": 375
   }
 }
